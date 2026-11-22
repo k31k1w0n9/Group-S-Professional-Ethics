@@ -22,10 +22,10 @@ The Consumer Protection (Electronic Trade Transaction) Regulations 2024 require 
 
 ## Proposed recommendations for the four issues
 
-1. **Privacy:** Give users a clear choice between manual location entry and device location access, and explain what each option changes. This supports informed choice under Kantian deontology; the privacy team's planned tests will determine what is already available.
+1. **Privacy:** Keep marketing notifications off by default and let users opt in during sign-up. This supports informed choice under Kantian deontology and addresses the default-on marketing setting found during the Part 2 tests.
 2. **Refunds:** Show the cancellation cut-off before payment, then display vendor acceptance clearly in the order status and provide an obvious route to support. This supports Kantian informed choice while protecting vendors from late cancellations.
 3. **Descriptions and photos:** Ask vendors to identify what a photo includes, correct conflicting collection times, and label illustrative images. This follows Kantian duties of honest communication without removing the flexibility of surplus-food offers.
-4. **Allergens:** Provide separate fields for known allergens, possible cross-contact and information that the vendor cannot confirm. This follows utilitarian reasoning by reducing avoidable safety risks while allowing vendors to state uncertainty rather than invent details.
+4. **Allergens:** Give vendors three clear options: "Contains", "May contain" or "Allergen information not provided". Show this information on listings and at checkout. This follows utilitarian reasoning by reducing safety risks while allowing vendors to state what they cannot confirm.
 
 ## Still to check
 
