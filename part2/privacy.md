@@ -4,11 +4,11 @@
 
 ## SE Code Analysis: Privacy
 
-We re-read ReMeal’s Privacy Notice and Terms on 12 November 2026, tested the web shop on 15 November and the Android app (version 1.1.19) on 16 November. Screenshots e01–e19 and e21–e24 are in `appendix/screenshots/part2-privacy/`.
+We re-read ReMeal’s Privacy Notice and Terms on 12 November 2026, tested the web shop on 15 November and the Android app (version 1.1.19) on 16 November. Screenshots (app e01–e24 without e20; web shop w01–w05) are in `appendix/screenshots/part2-privacy/`.
 
 ### Clauses 3.12 and 1.06: documents that match the software — does not meet
 
-Clause 3.12 covers software “and related documents”, and clause 1.06 asks for statements about software that are fair and not deceptive (IEEE-CS/ACM Joint Task Force, 1999). ReMeal’s documents do not describe the app accurately, in either direction.
+Clause 3.12 covers software “and related documents”, and clause 1.06 asks for fair, non-deceptive statements about software (IEEE-CS/ACM Joint Task Force, 1999). ReMeal’s documents misdescribe the app in both directions.
 
 They understate it in three places. The Terms say an account is needed to use the Platform and never mention guests (ReMeal, 2024b, § 2.1), yet in the app a guest can browse and fill a cart, and is stopped only at checkout (e07–e10). The Terms say accounts are deleted by email (§ 2.2), yet the Profile screen has a “Delete Account” button (e24). They also list a phone number for registration, which neither sign-up form requests (e12–e13).
 
@@ -16,7 +16,7 @@ The Notice overstates it. It lists selfie images, device identifiers such as IME
 
 ### Clause 3.13: properly authorised data use — partly meets
 
-Clause 3.13 requires data to be used only “in ways properly authorized”. ReMeal treats using the Platform as consent (ReMeal, 2024b, § 1.0). The app’s sign-up form has no tick box, only a line saying that creating an account means agreeing to both documents (e13). The web shop’s form has no consent wording, and the shop set analytics cookies before any choice was offered.
+Clause 3.13 requires data to be used only “in ways properly authorized”. ReMeal treats using the Platform as consent (ReMeal, 2024b, § 1.0). The app’s sign-up form has no tick box, only a line saying that creating an account means agreeing to both documents (e13). The web shop’s form has no consent wording (w04), and the shop set analytics cookies before any choice was offered. The Personal Data Protection Regulations 2013 require consent sought alongside another matter to be “presented distinguishable in its appearance” (reg 3(2)), which one line covering both documents does not clearly do.
 
 Marketing shows the weakness most clearly. In our test account, “Marketing Notifications” was already switched on when we first opened the settings (e23). The PDPA requires consent for processing (Personal Data Protection Act 2010, s 6(1)) and requires a “clear and readily accessible means” to exercise choice (s 7(3)). A switch that starts on, inside the Account tab, treats silence as agreement.
 
@@ -28,9 +28,9 @@ ReMeal handles location well. After we refused location access, the app opened a
 
 ### Clause 6.06 and where the Code stops
 
-Clause 6.06 asks engineers to obey the law, and on paper ReMeal may do so. Its Notice is bilingual as section 7(3) requires. Withdrawal by email fits section 38, which allows withdrawal “by notice in writing”, and users can stop direct marketing under section 43.
+Clause 6.06 asks engineers to obey the law, and on paper ReMeal may do so. Its Notice is bilingual as section 7(3) requires, although it gives only a general email address for its data protection officer, not the phone number that regulation 4 lists (w05). Withdrawal by email fits section 38, which allows withdrawal “by notice in writing”, and users can stop direct marketing under section 43.
 
-This is where the Code is insufficient. Default-on marketing can be lawful and still treat silence as consent, and the Code does not say whether a privacy choice should start on or off. That decision also belongs to product managers rather than engineers. For Section 6, utilitarianism can weigh promotions that may support vendors’ income against unwanted messages, while Kantian ethics asks whether consent assumed from inaction respects users’ autonomy.
+This is where the Code is insufficient. Default-on marketing can be lawful and still treat silence as consent, and the Code does not say whether a privacy choice should start on or off. That decision also belongs to product managers rather than engineers. Section 6 weighs this choice using utilitarian and Kantian reasoning.
 
 Across these clauses, we found no evidence that personal data was misused.
 
@@ -48,5 +48,6 @@ Our method had a cost. Testing the settings meant giving ReMeal a name and email
 
 - IEEE-CS/ACM Joint Task Force. (1999). *Software Engineering Code of Ethics and Professional Practice*. https://www.computer.org/education/code-of-ethics
 - Personal Data Protection Act 2010 (Malaysia), Act 709 (Reprint as at 15 September 2026). https://www.pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf
+- Personal Data Protection Regulations 2013 (Malaysia), P.U. (A) 335. https://www.pdp.gov.my/wp-content/uploads/2024/06/PERATURAN-PERLINDUGAN-DATA-PERIBADI-2013.pdf
 - ReMeal. (2024a). *Privacy Notice*. Last updated 9 June 2024. https://remeal.app/privacy-policy
 - ReMeal. (2024b). *Terms and Conditions*. Last updated 21 May 2024. https://remeal.app/terms-and-conditions

@@ -21,15 +21,15 @@ We will not submit real identity documents or payment card details, and we will 
 
 ## 1a. Web shop results (15 November 2026)
 
-ReMeal also runs a public web shop at https://remeal.app/shop/stores. The tests below were run there in a desktop browser with no account and with the browser's location permission already denied. They do not replace the Android tests above, because the web shop and the app may behave differently. Screenshots still need to be captured for the appendix.
+ReMeal also runs a public web shop at https://remeal.app/shop/stores. The tests below were run there in a desktop browser with no account and with the browser's location permission already denied. They do not replace the Android tests above, because the web shop and the app may behave differently. The behaviour was checked again on 26 November 2026 and screenshots w01–w04 were captured then; the results had not changed.
 
-| Test | What happened on the web shop |
-|---|---|
-| T1 Guest ordering | A guest can browse stores, listings, prices and collection times. Pressing “Add to cart” redirects to the log-in page, and the Cart and Orders pages also redirect to log-in. A guest cannot build a cart or reach checkout. |
-| T2 Location denied | With location permission denied, the shop still loaded. It showed “Kuala Lumpur” as the location and listed stores with distances. No location prompt or blocking message appeared. Pressing the location selector redirects to log-in (saved addresses), so a guest cannot change the default area. |
-| T3 Sign-up form | The form asks for first name (required), last name, email (required), password (required) and an optional referral code, or sign-up with Google or Apple. It has no tick box, no marketing opt-in and no consent wording. The Terms and Privacy Policy are linked only in the page footer. No phone number is requested, although the Terms list a mobile number for registration (§ 2.1). The form was viewed only; no account was created. |
-| T4 Settings | Not tested. It needs an account. |
-| Cookies (new) | Before any log-in or consent, the shop set Google Analytics cookies (`_ga`) and Stripe cookies (`__stripe_mid`, `__stripe_sid`). No cookie banner or cookie choice was shown. The Privacy Notice covers cookies in § 6. |
+| Test | What happened on the web shop | Screenshots |
+|---|---|---|
+| T1 Guest ordering | A guest can browse stores, listings, prices and collection times. Pressing “Add to cart” redirects to the log-in page, and the Cart and Orders pages also redirect to log-in. A guest cannot build a cart or reach checkout. | w02–w03 |
+| T2 Location denied | With location permission denied, the shop still loaded. It showed “Kuala Lumpur” as the location and listed stores with distances. No location prompt or blocking message appeared. Pressing the location selector redirects to log-in (saved addresses), so a guest cannot change the default area. | w01 |
+| T3 Sign-up form | The form asks for first name (required), last name, email (required), password (required) and an optional referral code, or sign-up with Google or Apple. It has no tick box, no marketing opt-in and no consent wording. The Terms and Privacy Policy are linked only in the page footer. No phone number is requested, although the Terms list a mobile number for registration (§ 2.1). The form was viewed only; no account was created. | w04 |
+| T4 Settings | Not tested. It needs an account. | – |
+| Cookies (new) | Before any log-in or consent, the shop set Google Analytics cookies (`_ga`) and Stripe cookies (`__stripe_mid`, `__stripe_sid`). No cookie banner or cookie choice was shown. The Privacy Notice covers cookies in § 6. | Cookie names read in the browser; no screenshot |
 
 ## 1b. Android app results (16 November 2026)
 
@@ -64,7 +64,7 @@ Read on 12 November 2026 from the live Privacy Notice (last updated 9 June 2024)
 
 ## 3. Comparison with the PDPA
 
-The amendment provisions below were checked against Act A1727 and the commencement gazette, P.U. (B) 522. Sections 6, 7, 38, 40 and 43 were checked on 19 November 2026 against the official reprint of Act 709 as at 15 September 2026. The 2013 Regulations have not been checked.
+The amendment provisions below were checked against Act A1727 and the commencement gazette, P.U. (B) 522. Sections 6, 7, 38, 40 and 43 were checked on 19 November 2026 against the official reprint of Act 709 as at 15 September 2026. Regulations 3 and 4 of the Personal Data Protection Regulations 2013 (P.U. (A) 335) were checked on 26 November 2026 against the official English text.
 
 | Provision | Requirement in brief | ReMeal's documents | Our reading |
 |---|---|---|---|
@@ -72,6 +72,9 @@ The amendment provisions below were checked against Act A1727 and the commenceme
 | s 7, Notice and Choice | Written notice of purposes, disclosures and how to limit processing, in the national and English languages | Bilingual notice; limiting processing is mostly by email | Language requirement appears met. Choice is weak. |
 | s 38, Withdrawal of consent | A data subject may withdraw consent by written notice | Email to the data protection officer | Appears consistent with the Act, but not easy to use. |
 | s 40, Sensitive personal data | Sensitive data such as health information only on listed conditions, mainly explicit consent; establishing, exercising or defending legal rights is also listed | Volunteered health data processed on “legitimate interests” | Possible gap. Needs care: we are comparing texts, not giving legal advice. |
+| Regs 2013, reg 3(1)–(2), Form of consent | Consent in a form that can be recorded; where the consent form also concerns another matter, the consent request must be “presented distinguishable in its appearance” | One line under the sign-up button covers the Terms and the Privacy Notice together; no separate consent control (e13, w04) | Possible gap. Whether one line counts as a distinguishable request is a legal question. |
+| Regs 2013, reg 3(3), Under-18s | Parental consent where the data subject is under 18 | Terms say users under 18 need parental consent, but neither sign-up form asks for age | Noted only; we did not test what happens for a minor. |
+| Regs 2013, reg 4, Contact details | The notice must give at least the contact person’s designation, a phone number, and an email address if any | § 10 names a data protection officer and gives a general email (info@remeal.app); no phone number (w05) | Possible gap. The web shop’s footer has a WhatsApp chat link, but that is not part of the Notice. |
 | s 12A, Data protection officer (in force 1 June 2025) | A data controller appoints a data protection officer and notifies the Commissioner | A data protection officer is mentioned, not named; contact by email | Cannot verify the appointment from outside. |
 | s 12B, Breach notification (in force 1 June 2025) | Notify the Commissioner of a breach, and data subjects where significant harm is likely | Not mentioned in the Notice | The Act does not require the Notice to cover this. Noted only. |
 | s 43A, Data portability (in force 1 June 2025) | A data subject may ask for data to be sent to another controller | A similar right is described in § 8 | Appears covered. |
@@ -81,4 +84,5 @@ The amendment provisions below were checked against Act A1727 and the commenceme
 
 - Personal Data Protection Act 2010 (Malaysia), Act 709. https://www.pdp.gov.my/en/akta/pdp-act-2010-en/
 - Personal Data Protection (Amendment) Act 2024 (Malaysia), Act A1727. https://www.pdp.gov.my/wp-content/uploads/2024/11/Act-A1727.pdf
+- Personal Data Protection Regulations 2013 (Malaysia), P.U. (A) 335. https://www.pdp.gov.my/wp-content/uploads/2024/06/PERATURAN-PERLINDUGAN-DATA-PERIBADI-2013.pdf
 - Personal Data Protection (Amendment) Act 2024: Appointment of Date of Coming into Operation, P.U. (B) 522 (Malaysia). https://www.pdp.gov.my/wp-content/uploads/2024/12/PENETAPAN-TARIKH-PERMULAAN-KUAT-KUASA.pdf
