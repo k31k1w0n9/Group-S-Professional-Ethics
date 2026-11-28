@@ -20,11 +20,17 @@ Clause 3.13 requires data to be used only “in ways properly authorized”. ReM
 
 Marketing shows the weakness most clearly. In our test account, “Marketing Notifications” was already switched on when we first opened the settings (e23). The PDPA requires consent for processing (Personal Data Protection Act 2010, s 6(1)) and requires a “clear and readily accessible means” to exercise choice (s 7(3)). A switch that starts on, inside the Account tab, treats silence as agreement.
 
-Health data needs separate care. The Notice processes volunteered allergy details on “legitimate interests” (§ 1.D; Fig. A6), but section 40 allows sensitive data only on listed conditions, mainly explicit consent. Legitimate interests is not one of them, although defending legal rights, which the Notice also cites, is. Because the Terms send customers to vendors for allergen information (§ 5.3), the safety advice itself may lead users to share health data in chat.
+Health data needs separate care. The Notice processes volunteered allergy details on “legitimate interests” (§ 1.D; Fig. A6), but section 40 allows sensitive data only on listed conditions, mainly explicit consent, and legitimate interests is not one of them. Because the Terms send customers to vendors for allergen information (§ 5.3), following that advice may put health data into chat.
 
 ### Clause 1.03: software that does not diminish privacy — largely meets
 
-ReMeal handles location well. After we refused location access, the app opened at a default Kuala Lumpur address, and “Set From Map” let us choose any area without device access (e04–e06, e19). This meets the Terms’ need for a location (§ 5.5) with less data. Two details count against it: because the app requests precise location, Android pre-selected “Precise” (e03), and the app asked for notifications immediately after the refusal and kept a banner urging users to enable them (e05–e06).
+Part 1 noted that providing a location and granting device access are different; the tests show why this matters. The Terms only require customers to “provide your location” so that nearby vendors can be shown (ReMeal, 2024b, § 5.5). That can be an area chosen once on a map. Device access is different: Android’s permission lets the app read the phone’s GPS whenever it is in use, and because ReMeal requests precise location, the prompt pre-selected “Precise” (e03).
+
+ReMeal treats device access as optional. After we refused it, the app opened at a default Kuala Lumpur address, “Set From Map” let us pick any area (e04–e06, e19), and the selector only said that location access gives “a greater experience” (e18). Customers can therefore meet the Terms with far less data, which supports clause 1.03. The weaker point came next: the app asked for notifications straight after the refusal and kept a banner urging users to enable them (e05–e06).
+
+### Comparison with similar apps
+
+Al Rezan et al. (2025, pp. 137–141) assessed the terms and privacy policies of nine Malaysian food delivery apps, including Grab, Foodpanda and Lalamove. None offered separate approvals for different parts of the agreement, five described a right to withdraw consent, and three dated their documents. ReMeal shares the first weakness but does better on the other two: its Notice describes withdrawal (§ 8), and both documents are dated. That study examined documents only. Our tests show that ReMeal’s documents and app do not always match, so a document review alone can misjudge an app.
 
 ### Clause 6.06 and where the Code stops
 
@@ -38,14 +44,13 @@ Across these clauses, we found no evidence that personal data was misused.
 
 Testing corrected our Part 1 view. Part 1 gave location the most attention, but the app already offers the choice we planned to recommend; the sign-up and marketing defaults proved weaker. Our privacy recommendation should move from location to consent defaults.
 
-We also learnt not to treat policies as descriptions of the app: a review based only on documents would have been unfair to ReMeal on guest access and deletion, and too generous on data collection.
-
 Our evidence has limits. We tested an emulator and a desktop browser, not a physical phone, and could not see what the app sends or stores. We did not press “Delete Account”, so deletion itself is untested. Our PDPA comparison sets ReMeal’s wording beside the Act; it is not a legal finding.
 
 Our method had a cost. Testing the settings meant giving ReMeal a name and email, so the review handed data to the system it assessed. Because we went looking for problems, we also recorded what ReMeal does well: guest browsing, working without device location and a bilingual Notice.
 
 ## References
 
+- Al Rezan, M. I., Hosain, M. M., & Karim, M. E. (2025). User acceptance of terms & conditions and privacy policy: A legal analysis of the position of food delivery mobile apps in the Malaysian context. *UUM Journal of Legal Studies, 16*(1), 130–149. https://doi.org/10.32890/uumjls2025.16.1.8
 - IEEE-CS/ACM Joint Task Force. (1999). *Software Engineering Code of Ethics and Professional Practice*. https://www.computer.org/education/code-of-ethics
 - Personal Data Protection Act 2010 (Malaysia), Act 709 (Reprint as at 15 September 2026). https://www.pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf
 - Personal Data Protection Regulations 2013 (Malaysia), P.U. (A) 335. https://www.pdp.gov.my/wp-content/uploads/2024/06/PERATURAN-PERLINDUGAN-DATA-PERIBADI-2013.pdf
