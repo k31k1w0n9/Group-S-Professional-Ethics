@@ -2,40 +2,93 @@
 
 [Back to the report](../README.md) · [Part 1 refunds](../issues/refunds.md) · [Screenshot evidence](../appendix/screenshot-evidence.md)
 
-## Evidence available so far
+## Existing Evidence
 
-ReMeal's Terms allow customers to cancel through in-app support before a vendor accepts the order. Under §§ 5.7–5.8, a customer who chooses to cancel after acceptance is not entitled to a refund (ReMeal, 2024b). In our Part 1 walkthrough on 3 November 2026, the delivery cart and checkout screens did not display this restriction before the "Proceed to Payment" button (Appendix, Figs. A18–A20). We did not enter the payment stage or place an order, so we cannot say whether a warning appears later or whether customers can see when a vendor accepts an order.
+ReMeal allows customers to request cancellation through in-app support before vendor acceptance. Customer-requested cancellations after acceptance are not eligible for a refund (ReMeal, 2024b, §§ 5.7–5.8).
 
-ReMeal's seller guide also describes full refunds for cancellations and partial refunds when part of an order cannot be fulfilled. It gives an example of a refund after completion when an item was left out (ReMeal, n.d.-d). These are different from a customer simply changing their mind. It would therefore be inaccurate to say that ReMeal never refunds orders after acceptance.
+During the Part 1 walkthrough on 3 November 2026, no cancellation warning was visible on the delivery cart and checkout screens before the "Proceed to Payment" button (Figs. A18–A20). Payment and order acceptance were not tested.
 
-## SE Code analysis: refunds
+## ReMeal's Operational Position
 
-**Clause 1.06, fairness and honest communication: partially meets.** ReMeal publishes its cancellation rules in the Terms, which is a positive step. However, the absence of a warning on the screens we examined raises a question about whether customers are given the restriction where it matters most. This does not prove deception, since the payment stage remains untested (IEEE-CS/ACM Joint Task Force, 1999).
+ReMeal's seller guide explains that unpaid orders are automatically cancelled after ten minutes and reserved inventory is restored. Paid orders are marked as Open, at which point vendors are instructed to prepare them (ReMeal, n.d.-c).
 
-**Clause 3.01, making trade-offs clear: partially meets.** The restriction has a reasonable purpose. Vendors may already be preparing food when an order is accepted, and late cancellations could leave them with unsold food. The trade-off is that customers risk losing their payment once acceptance takes place. Unless the app explains this point clearly and shows the order's status, users may not know when their options have changed. We need to check the order-status screens before making a final judgement.
+Restricting cancellations may protect vendors from lost sales, wasted food and preparation costs. However, the guide does not identify a separate Accepted status, making it unclear when the customer's cancellation rights change.
 
-**Clause 2.07, reporting concerns: relevant to improvement.** Engineers who find that customers cannot understand or check the cancellation cut-off should document the problem and raise it with the team responsible for the ordering process. Our screenshots identify a concern worth testing, not evidence of a confirmed Code breach.
+ReMeal permits full refunds and partial refunds for unfulfilled items. Its fees are recalculated after partial refunds, and no ReMeal fee applies to fully refunded orders. Refunds after completion must be processed by ReMeal and may reduce the vendor's balance (ReMeal, n.d.-d).
 
-## Comparison with Malaysian consumer rules
+These arrangements provide a possible operational justification for the restriction, although ReMeal does not explicitly explain why vendor acceptance was chosen as the cut-off.
 
-The Consumer Protection (Electronic Trade Transaction) Regulations 2024 require online marketplace suppliers to disclose terms and conditions of sale (reg. 3 and the Schedule). Regulation 6 requires an appropriate way to correct order errors before or after confirmation, while regulation 7 requires marketplace operators to provide a complaint channel. ReMeal publishes its Terms and provides in-app support (ReMeal, 2024b). What remains unclear is how easily customers can find and use these protections during an order. The Regulations do not explicitly require a separate cancellation warning beside the payment button or give an unrestricted right to cancel after acceptance. Our evidence is insufficient to conclude that ReMeal has breached them.
+## Comparison with Too Good To Go
 
-## Proposed recommendations for the four issues
+Too Good To Go operates a similar surplus-food marketplace. Yang and Yu (2026) found through economic modelling that surprise-bag sales can improve vendor profitability and reduce food waste, although waste reduction is not guaranteed under every condition.
 
-1. **Privacy:** Keep marketing notifications off by default and let users opt in during sign-up. This supports informed choice under Kantian deontology and addresses the default-on marketing setting found during the Part 2 tests.
-2. **Refunds:** Show the cancellation cut-off before payment, then display vendor acceptance clearly in the order status and provide an obvious route to support. This supports Kantian informed choice while protecting vendors from late cancellations.
-3. **Descriptions and photos:** Ask vendors to identify what a photo includes, correct conflicting collection times, and label illustrative images. This follows Kantian duties of honest communication without removing the flexibility of surplus-food offers.
-4. **Allergens:** Give vendors three clear options: "Contains", "May contain" or "Allergen information not provided". Show this information on listings and at checkout. This follows utilitarian reasoning by reducing safety risks while allowing vendors to state what they cannot confirm.
+Too Good To Go's published UK Terms allow customers to cancel through the app before collection is completed or the collection window ends, whichever occurs first. Eligible cancellations result in the release or refund of payment (Too Good To Go, 2024, §§ 3.6, 5.4).
 
-## Still to check
+This differs from ReMeal's acceptance-based restriction and illustrates another way of balancing customer flexibility with surplus-food sales. However, differences in payment arrangements, food preparation and jurisdiction limit the comparison. Too Good To Go's documents were reviewed, but its cancellation process was not tested firsthand.
 
-- Inspect the next payment screen without entering payment details or placing an order. Record whether the policy is displayed.
-- Check whether customers can see vendor acceptance and how to request cancellation or report an incorrect order. Record screenshots and dates.
-- Review refund-related feedback in the group's shared app-store sample. Record the review text, date and context; do not treat unverified complaints as established facts.
+## SE Code Analysis: Refunds
+
+### Clause 1.06: Fair and honest communication (partially meets)
+
+ReMeal publishes its cancellation conditions and provides refund mechanisms. However, the restriction was not visible on the checkout screens examined. Publishing accurate Terms is beneficial, but customers should also understand important financial conditions before committing to an order. The untested payment stage prevents a stronger conclusion.
+
+### Clause 3.01: Appropriate and clear trade-offs (partially meets)
+
+Restricting cancellations may reduce vendor losses and unnecessary food preparation. Customers, however, risk losing their payment after acceptance. The comparison with Too Good To Go shows that surplus-food platforms can adopt different cancellation arrangements. ReMeal's approach may be reasonable, but the point at which cancellation becomes non-refundable should be clearly communicated.
+
+### Clause 2.07: Reporting significant concerns
+
+Engineers should document and raise concerns about unclear cancellation conditions with the responsible management team. Further testing is necessary before concluding that the current implementation fails to communicate these conditions.
+
+## Comparison with Malaysian Consumer Rules
+
+The Consumer Protection (Electronic Trade Transaction) Regulations 2024 require suppliers to disclose sale conditions (reg. 3 and the Schedule), provide mechanisms for correcting order errors (reg. 6), and require marketplace operators to provide complaint channels (reg. 7).
+
+ReMeal publishes its Terms and provides support. These regulations do not explicitly require a separate checkout cancellation warning or establish an unrestricted right to cancel after acceptance. The current evidence does not establish a legal breach.
+
+## Stakeholders Affected
+
+| Stakeholder | Feature or practice | Potential effect | Evidence |
+|---|---|---|---|
+| Customers (direct) | Cancellation restriction | Financial loss following acceptance | Terms §§ 5.7–5.8; Figs. A18–A20 |
+| Vendors (business partners) | Preparation and reservation of paid orders | Lost sales and wasted stock following cancellations | ReMeal, n.d.-c |
+| Kitchen staff (workers) | Preparing accepted orders | Wasted preparation time and labour | ReMeal, n.d.-c |
+| ReMeal management and support staff (operator) | Refund approval and complaint handling | Responsibility for resolving completed-order disputes | ReMeal, n.d.-d |
+| Software developers | Checkout and order-status design | Responsibility for clearly communicating restrictions | Figs. A18–A20 |
+| Payment service providers | Payment and refund processing | Financial transaction and refund administration | ReMeal, n.d.-d |
+| Other customers (indirect) | Reserved inventory | Reduced availability while stock is reserved | ReMeal, n.d.-c |
+| Consumer protection authorities (indirect) | Marketplace disclosures and complaint mechanisms | Oversight of consumer protection requirements | Consumer Protection Regulations 2024 |
+
+## Critical Reflection
+
+A restrictive cancellation policy is not necessarily unethical. Vendors need protection from losses, particularly when dealing with perishable food. The concern is whether customers understand the restriction before paying and can distinguish voluntary cancellations from legitimate refund requests.
+
+Software engineers must consider both interests when designing the ordering process. The Code supports honest communication but does not establish an exact cancellation cut-off or determine where the warning must appear.
+
+## Proposed Recommendations for the Four Issues
+
+1. **Privacy:** Keep marketing notifications off by default and allow users to opt in during sign-up. This supports informed choice under Kantian deontology and addresses the default-on setting found during Part 2 testing.
+
+2. **Refunds:** Display the cancellation restriction before payment, clearly communicate vendor acceptance and provide an accessible refund request process. This respects customer autonomy while protecting vendors from late cancellations.
+
+3. **Descriptions and photos:** Ask vendors to clarify portions, distinguish illustrative photos from actual products and state the minimum value of mystery bags. This supports honest communication under Kantian deontology without removing the flexibility of surplus-food sales.
+
+4. **Allergens:** Introduce structured fields for known allergens, possible cross-contact and unavailable information. Display this information on listings and at checkout. This supports utilitarian harm reduction while allowing vendors to acknowledge uncertainty.
+
+## Still to Check
+
+- Ask ReMeal to clarify its reasons for the acceptance-based cancellation restriction.
+- Inspect the payment-stage screens for cancellation warnings.
+- Investigate how vendor acceptance is communicated and how refund requests are submitted.
+- Review refund-related feedback in the group's shared app-store sample.
+- Record new findings and supporting screenshots.
 
 ## References
 
-- Consumer Protection (Electronic Trade Transaction) Regulations 2024 (Malaysia), P.U. (A) 449. https://repositori.kpdn.gov.my/bitstream/123456789/5299/1/PERATURAN%20URUSNIAGA%20PERDAGANGAN%20DALAM%20ELEKTRONIK%202024.pdf
+- Consumer Protection (Electronic Trade Transaction) Regulations 2024 (Malaysia), P.U. (A) 449. https://repositori.kpdn.gov.my/bitstream/123456789/5299/1/PERATURAN%20URUSNIAGA%20DALAM%20ELEKTRONIK%202024.pdf
 - IEEE-CS/ACM Joint Task Force. (1999). *Software Engineering Code of Ethics and Professional Practice*. https://www.computer.org/education/code-of-ethics
+- ReMeal. (n.d.-c). *Making your first sale*. https://remeal.app/guides/making-your-first-sale
 - ReMeal. (n.d.-d). *Refunds and payouts*. https://remeal.app/guides/refunds-and-payouts
 - ReMeal. (2024b). *Terms and Conditions*. https://remeal.app/terms-and-conditions
+- Too Good To Go. (2024). *User terms*. https://www.toogoodtogo.com/en-gb/legal/terms-and-conditions-using-the-app
+- Yang, L., & Yu, M. (2026). Too Good To Go: Combating food waste with surprise clearance. *Management Science, 72*(3), 2307–2325. https://doi.org/10.1287/mnsc.2023.03001
