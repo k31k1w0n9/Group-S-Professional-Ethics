@@ -4,7 +4,7 @@
 
 ## New Evidence: Allergen Survey of All Public Listings
 
-Part 1 reviewed four listings from two stores. To test whether the gaps found there are typical, on 12 November 2026 we reviewed every listing (including sold-out items) at all 18 stores shown on ReMeal’s public web shop, with the location set to Kuala Lumpur (ReMeal, n.d.-e). We recorded any allergen wording in each listing (Appendix, Table B1). The web shop may differ from the mobile app, which we check separately.
+Part 1 reviewed four listings from two stores. To test whether the gaps found there are typical, on 12 November 2026 we reviewed every listing (including sold-out items) at all 18 stores shown on ReMeal’s public web shop, with the location set to Kuala Lumpur (ReMeal, n.d.-e). We recorded any allergen wording in each listing (Appendix, Table B1). The Android app shows the same free-text descriptions, with no separate allergen field on the listing sheet (privacy screenshots e06–e07, 16 November).
 
 **Table 5.1. Allergen information across 178 listings**
 
@@ -16,16 +16,20 @@ Part 1 reviewed four listings from two stores. To test whether the gaps found th
 | Listings sold specifically for children with no allergen statement | 13 of 13 |
 | Allergen statements with an unclear or contradictory meaning | 2 of 32 |
 
-Excluding one grocer’s 31 items (raw produce, rice and coffee), the share with an allergen statement is 32 of 147 (22%).
+Excluding one grocer’s 31 items (raw produce, rice and coffee), the share with an allergen statement is 32 of 147 (22%). The seven listings recorded for the descriptions section on 26 November, three of them from stores added since our survey, show the same pattern: only one (Linkway Cafe, also at Sunway Resort Hotel) names allergens (Descriptions section, Table 1).
 
 Allergen information is written as free text inside each description, so its format depends on the vendor. Sunset Terrace’s newer set meals separate “Contains” from “May contain” and warn of cross-contamination risk. Its earlier menus list allergens without saying which category applies. Two notes are unclear. One reads “Shelfish,Dairy,Nuts,Gluten free”, which could mean that the dish is free of all four or only of gluten. Another lists “shellfish (razor clam)” and then “no shellfish, fish, egg as ingredients”. Krem Tarik uses a short, consistent line (“Contains dairy”), once misspelt “Contains diary”.
+
+Customers also cannot narrow listings by allergen. On 29 November the web shop offered only course-type categories (Mystery Bags, Dine-In, Meals, Desserts and others) and a search box, with no dietary filter; the app’s home screen shows the same (e06). Search matches listing titles, not descriptions: “waffle” found 10 items, but “dairy”, “gluten” and “allergen” found none, although 12 Krem Tarik listings say “Contains dairy” (screenshots a01–a03 in `appendix/screenshots/part2-allergens/`).
+
+Checkout adds no allergen warning either (Fig. A20). The only place to mention an allergy is a free-text “Notes to Seller” box, which vendors may decline without refund (ReMeal, 2024b, § 5.2), and the out-of-stock option defaults to “Replace with alternative if available”, so a customer may receive an item whose description they never read.
 
 ## Analysis Using the SE Code
 
 ### Clause 1.04 — Disclose potential dangers: partly meets
 
 **Claim.** ReMeal discloses the general allergen risk, but not where customers decide what to buy.
-**Evidence.** The Terms say goods are not guaranteed allergen-free and tell customers to contact the vendor (ReMeal, 2024b, § 5.3). Yet 146 of 178 listings carry no allergen statement or warning.
+**Evidence.** The Terms say goods are not guaranteed allergen-free and tell customers to contact the vendor (ReMeal, 2024b, § 5.3). Yet 146 of 178 listings carry no allergen statement or warning, and checkout repeats none (Fig. A20).
 **Reasoning.** Clause 1.04 asks engineers to disclose potential dangers associated with software or related documents to appropriate persons. A warning placed only in the Terms reaches few users, since most people skip such documents (Obar & Oeldorf-Hirsch, 2020).
 **Counterpoint.** The danger comes from the food, not the software, and ReMeal does disclose it. However, listing pages are the documents customers rely on, so a warning there falls within the clause.
 
@@ -36,12 +40,12 @@ Allergen information is written as free text inside each description, so its for
 **Reasoning.** Software that publishes a note such as “Shelfish,Dairy,Nuts,Gluten free” without a structured field or a prompt to check it gives no well-founded belief that allergen information is safe to rely on.
 **Counterpoint.** Even a perfect field depends on vendors’ knowledge and food handling, which ReMeal cannot verify (Tan et al., 2023). The platform can improve how information is collected, but cannot guarantee it is accurate.
 
-### Clause 1.07 — Consider factors that reduce access: diverges (provisional)
+### Clause 1.07 — Consider factors that reduce access: diverges
 
 **Claim.** Customers with food allergies get little of ReMeal’s benefit.
-**Evidence.** Sixteen of 18 stores give no allergen information. All 15 mystery items and all 13 children’s listings lack it.
-**Reasoning.** Clause 1.07 asks engineers to consider factors that diminish access to software’s benefits. Food hypersensitivity is such a factor, and the cheapest items (mystery bags) are the least usable.
-**Counterpoint.** Mystery items are uncertain by design, and customers can ask vendors. This shifts the burden to each customer, though, and the verdict stays provisional until we check the app for filters and test how vendors respond.
+**Evidence.** Sixteen of 18 stores give no allergen information. All 15 mystery items and all 13 children’s listings lack it. Neither the app nor the web shop has an allergen filter, and search ignores the allergen statements that do exist.
+**Reasoning.** Clause 1.07 asks engineers to consider factors that diminish access to software’s benefits. Food hypersensitivity is such a factor: an allergic customer must open listings one by one, and the cheapest items (mystery bags) are the least usable.
+**Counterpoint.** Mystery items are uncertain by design, and customers can ask vendors. That shifts the burden to each customer, however, and we did not test how quickly or accurately vendors answer, so the cost of asking remains unmeasured.
 
 ## Why the Code Cannot Settle This (input for Section 6)
 
@@ -63,7 +67,7 @@ The tension sits inside clause 1.03 itself, which asks for software that is safe
 
 ## Recommendation (input for Section 8)
 
-**Require a choice, not a list.** Every listing should carry one of three structured options: “Contains: …”, “May contain: …”, or “Allergen information not provided — ask the store”. Customers should also see the § 5.3 warning on the listing and at checkout, not only in the Terms. The form should flag notes that name an allergen and also deny it, such as the razor-clam note, for the vendor to correct.
+**Require a choice, not a list.** Every listing should carry one of three structured options: “Contains: …”, “May contain: …”, or “Allergen information not provided — ask the store”. Customers should also see the § 5.3 warning on the listing and at checkout, not only in the Terms. The form should flag notes that name an allergen and also deny it, such as the razor-clam note, for the vendor to correct. Once the field exists, it can drive an allergen filter, which neither the app nor the web shop currently offers.
 
 - **Utilitarian grounding.** The third option costs vendors one tap, so it should not deter surplus listings and keeps the waste-reduction benefit. Clear statements reduce the expected harm to customers with allergies.
 - **Kantian grounding.** Even when a vendor provides nothing, customers are told so, rather than having to infer it from silence. That respects their ability to make an informed choice, and it does not depend on whether the overall outcome improves.
