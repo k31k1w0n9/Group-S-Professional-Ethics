@@ -21,6 +21,16 @@
 | 6 | [Ethics](ethical-analysis.md) |
 | Appendix | [Screenshots](appendix/screenshot-evidence.md) |
 
+### Part 2 Drafts
+
+| Issue | File |
+|---|---|
+| Introduction and ethical analysis | [Coordinator draft](part2/part2-coordinator-draft.md) |
+| Privacy | [Analysis](part2/privacy.md) · [Evidence and PDPA comparison](part2/privacy-evidence-plan.md) |
+| Refunds | [Refunds](part2/refunds.md) |
+| Descriptions and photos | [Descriptions and photos](part2/descriptions-and-photos.md) |
+| Allergens | [Allergens](part2/allergens.md) |
+
 ## 1. Introduction
 
 We examine whether ReMeal’s worthwhile aim—reducing food waste and meal costs—can coexist with unfair design or policies. Our preliminary investigation covers privacy, refunds, food descriptions and allergens; Part 2 will extend the evidence and analysis.
@@ -102,7 +112,9 @@ Test account and location choices, guest ordering, payment-stage disclosures and
 - Mill, J. S. (1863). *Utilitarianism*. Parker, Son, and Bourn.
 - Nouwens, M., Liccardi, I., Veale, M., Karger, D., & Kagal, L. (2020). Dark patterns after the GDPR: Scraping consent pop-ups and demonstrating their influence. In *Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems*. ACM. https://doi.org/10.1145/3313831.3376321
 - Obar, J. A., & Oeldorf-Hirsch, A. (2020). The biggest lie on the internet: Ignoring the privacy policies and terms of service policies of social networking services. *Information, Communication & Society, 23*(1), 128–147. https://doi.org/10.1080/1369118X.2018.1486870
+- Personal Data Protection Act 2010 (Malaysia), Act 709 (Reprint as at 15 September 2026). https://www.pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf
 - Personal Data Protection Department, Malaysia. (2024). *Personal Data Protection (Amendment) Act 2024*. https://www.pdp.gov.my/en/akta/personal-data-protection-amendment-act-2024/
+- Personal Data Protection Regulations 2013 (Malaysia), P.U. (A) 335. https://www.pdp.gov.my/wp-content/uploads/2024/06/PERATURAN-PERLINDUGAN-DATA-PERIBADI-2013.pdf
 - ReMeal. (n.d.-a). *ReMeal*. https://remeal.app/
 - ReMeal. (n.d.-b). *ReMeal – Rescue Surplus Food* [Google Play listing]. https://play.google.com/store/apps/details?id=app.remeal.user
 - ReMeal. (n.d.-c). *Making your first sale*. https://remeal.app/guides/making-your-first-sale
