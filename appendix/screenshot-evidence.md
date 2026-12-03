@@ -14,6 +14,7 @@ Use the index to find a figure, then expand **View screenshot** to see a centred
 | Supplemental allergen example | [A17](#figure-a17-separate-listing-with-a-may-contain-traces-allergen-note) | An example outside Table 1 |
 | Delivery cart and checkout | [A18](#figure-a18-remeal-delivery-cart)–[A20](#figure-a20-delivery-checkout-lower-section) | Prices, replacement options and visible warnings |
 | Four sampled listings | [A21](#figure-a21-dorsett-40-off-buffet-breakfast-available-daily-listing)–[A24](#figure-a24-krem-waffle--eternal-series-listing) | Table 1 and food/allergen findings |
+| Part 2 tests: privacy, allergens, listings | [Part 2 Evidence](#part-2-evidence) | Part 2 findings |
 
 **Capture dates:** A1–A15 and A17: 2 November 2026, as recorded by the group. A16 and A18–A20: 3 November 2026. A21–A24: 1–3 November 2026, as recorded by the group. These images record displayed information, not independently verified vendor claims or backend behaviour.
 
@@ -380,3 +381,68 @@ The listing describes one golden waffle served with a mystery scoop from four po
 ## Evidence limitations
 
 We didn't inspect network traffic, servers or vendor systems; explicitly deny location permission; test whether the location banner returns; or test ordering from the default location. The home screen showed University of Nottingham Malaysia, but we could not establish how that default was selected. The account-creation form was not opened. The app-store disclosures are developer-supplied.
+
+## Part 2 Evidence
+
+Select a code to open the full-size image. Names and emails in signed-in screens are blacked out.
+
+### Privacy: Android app (16 November 2026)
+
+ReMeal 1.1.19 on an Android Studio emulator. There is no e20.
+
+| Code | What it shows |
+|---|---|
+| [e01](screenshots/part2-privacy/e01-launch.png) | App start: Google, email/phone, “Create an account” and “Continue as Guest” |
+| [e02](screenshots/part2-privacy/e02-after-guest.png) | After “Continue as Guest”: Set Location screen |
+| [e03](screenshots/part2-privacy/e03-location-prompt.png) | Android location prompt, “Precise” pre-selected |
+| [e04](screenshots/part2-privacy/e04-after-deny.png) | Notification prompt straight after “Don’t allow” on location |
+| [e05](screenshots/part2-privacy/e05-after-notif-deny.png) | Home screen at a default Kuala Lumpur address, promotion pop-up |
+| [e06](screenshots/part2-privacy/e06-home-default-location.png) | Home screen with “Enable notifications” banner |
+| [e07](screenshots/part2-privacy/e07-listing.png) | Listing opened as a guest |
+| [e08](screenshots/part2-privacy/e08-after-add-to-cart.png) | Item added to cart as a guest |
+| [e09](screenshots/part2-privacy/e09-guest-cart.png) | Guest cart with subtotal |
+| [e10](screenshots/part2-privacy/e10-guest-checkout.png) | Checkout: “Sorry! You are not logged in” |
+| [e11](screenshots/part2-privacy/e11-login-screen.png) | Log-in screen after “Login to Continue” |
+| [e12](screenshots/part2-privacy/e12-signup-form.png) | App sign-up form, upper part |
+| [e13](screenshots/part2-privacy/e13-signup-form-lower.png) | App sign-up form, lower part, with the only consent line |
+| [e14](screenshots/part2-privacy/e14-back-as-guest.png) | Back on the home screen as a guest |
+| [e15](screenshots/part2-privacy/e15-guest-account.png) | Account tab as a guest |
+| [e16](screenshots/part2-privacy/e16-guest-account-lower.png) | Account tab as a guest, lower part |
+| [e17](screenshots/part2-privacy/e17-notification-settings.png) | Notification Settings as a guest: “You are not logged in” |
+| [e18](screenshots/part2-privacy/e18-location-selector.png) | Location selector: “Enable location access for a greater experience” |
+| [e19](screenshots/part2-privacy/e19-set-from-map.png) | “Set From Map”: choosing an address without device location |
+| [e21](screenshots/part2-privacy/e21-account-signed-in.png) | Account tab signed in (name redacted) |
+| [e22](screenshots/part2-privacy/e22-account-signed-in-lower.png) | Account tab signed in, lower part (name redacted) |
+| [e23](screenshots/part2-privacy/e23-notification-settings-signed-in.png) | Notification Settings signed in: “Marketing Notifications” on |
+| [e24](screenshots/part2-privacy/e24-profile.png) | Profile with “Delete Account” button (name and email redacted) |
+
+### Privacy: web shop and Privacy Notice (captured 26 November 2026)
+
+| Code | What it shows |
+|---|---|
+| [w01](screenshots/part2-privacy/w01-shop-default-location.jpg) | Web shop loads at “Kuala Lumpur” with location denied |
+| [w02](screenshots/part2-privacy/w02-store-add-to-cart.jpg) | Store page with “Add to cart” buttons |
+| [w03](screenshots/part2-privacy/w03-guest-redirected-to-login.jpg) | “Add to cart” as a guest opens the log-in page |
+| [w04](screenshots/part2-privacy/w04-signup-form.jpg) | Web shop sign-up form: no tick box or consent wording |
+| [w05](screenshots/part2-privacy/w05-notice-contact-section.jpg) | Privacy Notice § 10: email-only contact for the data protection officer |
+
+### Allergens: web shop (29 November 2026)
+
+| Code | What it shows |
+|---|---|
+| [a01](screenshots/part2-allergens/a01-web-shop-categories.jpg) | Web shop home: course-type categories, no dietary filter |
+| [a02](screenshots/part2-allergens/a02-search-dairy-no-results.jpg) | Search for “dairy” returns no results |
+| [a03](screenshots/part2-allergens/a03-krem-tarik-store.jpg) | Krem Tarik store page reached from a “waffle” search |
+
+### Descriptions and photos: listings (26 November 2026)
+
+| Code | What it shows |
+|---|---|
+| [d01](screenshots/part2-descriptions-and-photos/01-gula-cakery-mystery-bag.jpg) | Table 1, listing 1: Gula Cakery Mystery Bag |
+| [d02](screenshots/part2-descriptions-and-photos/02-takoyaki-surprise-box.jpg) | Table 1, listing 2: Takoyaki Surprise Box |
+| [d03](screenshots/part2-descriptions-and-photos/03-grill-nites-buffet.jpg) | Table 1, listing 3: Grill Nites Buffet (Adult) |
+| [d04](screenshots/part2-descriptions-and-photos/04-the-grand-dinner.jpg) | Table 1, listing 4: The Grand Dinner (Child) |
+| [d05](screenshots/part2-descriptions-and-photos/05-red-velvet-mini.jpg) | Table 1, listing 5: Red Velvet Mini |
+| [d06](screenshots/part2-descriptions-and-photos/06-pistachio-financier.jpg) | Table 1, listing 6: Pistachio Financier |
+| [d07a](screenshots/part2-descriptions-and-photos/07-1-jom-minum-petang.jpg) | Table 1, listing 7: Jom Minum Petang (part 1) |
+| [d07b](screenshots/part2-descriptions-and-photos/07-2-jom-minum-petang.jpg) | Table 1, listing 7: Jom Minum Petang (part 2) |
