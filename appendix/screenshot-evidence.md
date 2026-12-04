@@ -436,7 +436,7 @@ ReMeal 1.1.19 on an Android Studio emulator. There is no e20.
 | [a04](screenshots/part2-allergens/a04-search-dairy-closeup.png) | Close-up of a02: “No stores found” and “No food found” for “dairy” |
 | [a05](screenshots/part2-allergens/a05-listing-contains-dairy.png) | Krem Tarik “Mystery Single Scoop – Eternal Series” listing expanded, ending “Contains dairy.” |
 
-### Descriptions and photos: listings (26 November 2026)
+### Descriptions and photos: listings (26 November 2026 – 4 December 2026)
 
 | Code | What it shows |
 |---|---|
@@ -448,3 +448,16 @@ ReMeal 1.1.19 on an Android Studio emulator. There is no e20.
 | [d06](screenshots/part2-descriptions-and-photos/06-pistachio-financier.jpg) | Table 1, listing 6: Pistachio Financier |
 | [d07a](screenshots/part2-descriptions-and-photos/07-1-jom-minum-petang.jpg) | Table 1, listing 7: Jom Minum Petang (part 1) |
 | [d07b](screenshots/part2-descriptions-and-photos/07-2-jom-minum-petang.jpg) | Table 1, listing 7: Jom Minum Petang (part 2) |
+| [d08](screenshots/part2-descriptions-and-photos/08-4pcs-assorted-premium-cupcakes.jpg) | Table 1, listing 8: 4 pcs Assorted Premium Cupcakes |
+| [d09](screenshots/part2-descriptions-and-photos/09-breakfast-dine-in-buffet.jpg) | Table 1, listing 9: Breakfast Dine-in Buffet (SeniorCitizen) |
+| [d10](screenshots/part2-descriptions-and-photos/10-buffet-in-a-box.jpg) | Table 1, listing 10: Buffet in a Box (Compartment Box) |
+| [d11](screenshots/part2-descriptions-and-photos/11-cantonese-styles-noodles.jpg) | Table 1, listing 11: Cantonese Styles Noodles with River Prawn |
+| [d12](screenshots/part2-descriptions-and-photos/12-egg-fried-rice.jpg) | Table 1, listing 12: Egg Fried Rice |
+| [d13](screenshots/part2-descriptions-and-photos/13-strawberry-rose-lychee-buttercake.jpg) | Table 1, listing 13: Strawberry Rose LycheeButtercake |
+| [d14](screenshots/part2-descriptions-and-photos/14-pastries-mystery-bag.jpg) | Table 1, listing 14: Pastries Mystery Bag |
+| [d15](screenshots/part2-descriptions-and-photos/15-mystery-gift-box.jpg) | Table 1, listing 15: Mystery Gift Box |
+| [d16](screenshots/part2-descriptions-and-photos/16-single-box-original.jpg) | Table 1, listing 16: Single Box Original |
+| [d17](screenshots/part2-descriptions-and-photos/17-family-box-cheese-and-spicy.jpg) | Table 1, listing 17: Family Box Cheese & Spicy |
+| [d18](screenshots/part2-descriptions-and-photos/18-surprise-me-cake.jpg) | Table 1, listing 18: Surprise Me Cake |
+| [d19](screenshots/part2-descriptions-and-photos/19-detox-drink.jpg) | Table 1, listing 19: Detox Drink (Apple Cider & GreenTea)500ml |
+| [d20](screenshots/part2-descriptions-and-photos/20-flat-croissant.jpg) | Table 1, listing 20: Flat Croissant |

@@ -1,5 +1,5 @@
 # Part2 - Descriptions and Photos (draft)
-
+[Report](../README.md) · [Part 1 privacy section](../issues/privacy.md)· [Evidence plan and test results](privacy-evidence-plan.md)
 
 ## Observed Food Listing
 | No. | Listing title / store name | Observed date | ReMeal category | Collection time | Price / discount | Description details | description missing or unclear | Photo vs. description |
@@ -25,7 +25,6 @@ Dine-in breakfast buffet offering local and international dishes for customers a
 | 18 | Surprise Me Cake (4") / Hogan Bakery @ Cheras Leisure Mall | 27th Nov 2026 | Desserts | 19:00 - 21:30 | RM24.00(was RM48.00) / 50% off | a randomly selected 4-inch whole cake | ingredients, allergens, desserts may be included | only shows one type of cakes |
 | 19 | Detox Drink (Apple Cider & GreenTea)500ml / Deligateaux | 28th Nov 2026 | Drinks | 09:00 - 16:00 | RM6.18(was RM-9.50) / 35% off | herbal drink with apple cider vinegar and green tea, with claimed health benefits | allergens | shows the drink clearly |
 | 20 | Flat Croissant / Linkway Cafe at Sunway Resort Hotel | 4th Dev 2026 | Bread & Pastries | 16:00 - 21:30 | RM8.95(was RM 17.90) / 50% off | ingredients and allergens listed; 50% off after 6 PM; consume within 24 hours | portion size per bread | shows the bread clearly |
-
 *(Table 1)*
 
 ## Stakeholders affected
