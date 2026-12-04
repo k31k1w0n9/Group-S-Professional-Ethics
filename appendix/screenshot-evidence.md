@@ -433,6 +433,8 @@ ReMeal 1.1.19 on an Android Studio emulator. There is no e20.
 | [a01](screenshots/part2-allergens/a01-web-shop-categories.jpg) | Web shop home: course-type categories, no dietary filter |
 | [a02](screenshots/part2-allergens/a02-search-dairy-no-results.jpg) | Search for “dairy” returns no results |
 | [a03](screenshots/part2-allergens/a03-krem-tarik-store.jpg) | Krem Tarik store page reached from a “waffle” search |
+| [a04](screenshots/part2-allergens/a04-search-dairy-closeup.png) | Close-up of a02: “No stores found” and “No food found” for “dairy” |
+| [a05](screenshots/part2-allergens/a05-listing-contains-dairy.png) | Krem Tarik “Mystery Single Scoop – Eternal Series” listing expanded, ending “Contains dairy.” |
 
 ### Descriptions and photos: listings (26 November 2026)
 
