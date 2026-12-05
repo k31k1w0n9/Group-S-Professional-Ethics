@@ -461,3 +461,4 @@ ReMeal 1.1.19 on an Android Studio emulator. There is no e20.
 | [d18](screenshots/part2-descriptions-and-photos/18-surprise-me-cake.jpg) | Table 1, listing 18: Surprise Me Cake |
 | [d19](screenshots/part2-descriptions-and-photos/19-detox-drink.jpg) | Table 1, listing 19: Detox Drink (Apple Cider & GreenTea)500ml |
 | [d20](screenshots/part2-descriptions-and-photos/20-flat-croissant.jpg) | Table 1, listing 20: Flat Croissant |
+| [d21](screenshots/part2-descriptions-and-photos/ReMeal-seller-guide.png) | ReMeal’s seller guide asks vendors to describe the type and value of food in a Mystery Bag and include a clear product photo. |
