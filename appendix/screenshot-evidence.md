@@ -462,3 +462,9 @@ ReMeal 1.1.19 on an Android Studio emulator. There is no e20.
 | [d19](screenshots/part2-descriptions-and-photos/19-detox-drink.jpg) | Table 1, listing 19: Detox Drink (Apple Cider & GreenTea)500ml |
 | [d20](screenshots/part2-descriptions-and-photos/20-flat-croissant.jpg) | Table 1, listing 20: Flat Croissant |
 | [d21](screenshots/part2-descriptions-and-photos/ReMeal-seller-guide.png) | ReMeal’s seller guide asks vendors to describe the type and value of food in a Mystery Bag and include a clear product photo. |
+
+### Refunds and cancellations: customer support correspondence (5 December 2026)
+
+| Code | What it shows |
+|---|---|
+| [r01](screenshots/part2-refunds/r01-remeal-support-response.png) | ReMeal Customer Support explains the operational justification for the acceptance-based cancellation restriction, order confirmation and the in-app refund request process for missing or incorrect items. |
