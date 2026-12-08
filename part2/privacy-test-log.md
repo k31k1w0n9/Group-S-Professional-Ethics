@@ -1,27 +1,27 @@
-# Part 2 Privacy: Evidence Plan and PDPA Comparison
+# Appendix: Privacy Test Log and PDPA Comparison
 
-[Report](../README.md) · [Part 1 privacy section](../issues/privacy.md)
+[Report](../README.md) · [Privacy analysis](privacy.md)
 
-Working file for the privacy issue in Part 2. It records what we still need to test in the app, how each test will be recorded, and how ReMeal's published documents compare with the Personal Data Protection Act 2010 (PDPA) as amended in 2024.
+This appendix supports the [privacy analysis](privacy.md). It records the privacy tests we ran on ReMeal's app and web shop, our reading of ReMeal's published documents, and how those documents compare with the Personal Data Protection Act 2010 (PDPA) as amended in 2024.
 
-## 1. Hands-on tests
+## 1. Test design
 
-Part 1 left four privacy questions untested (README § 3.2). Each test below uses a test account on one Android phone. For every step, take a screenshot and note the date, device and app version.
+Part 1 left four privacy questions untested. For every step we took a screenshot and noted the date, device and app version.
 
-| # | Question | Steps | What to record | Status |
+| # | Question | Steps | What we recorded | Where tested |
 |---|---|---|---|---|
-| T1 | Can a guest place an order? | Continue as guest → open a listing → add to cart → go to checkout. Stop before payment. | The exact screen where the app asks for sign-in, if it does, and what it asks for | Done on web shop and app (1a, 1b) |
-| T2 | Does the app work with location denied? | Clear app data → choose “Use Current Location” → tap “Don’t allow” on the Android prompt → try to browse and add to cart. Repeat with “Set From Map”. | Whether the app blocks, repeats the prompt, or falls back to the default location; whether a manual area or address can be entered | Done on web shop and app (1a, 1b) |
-| T3 | What consent options does the sign-up form offer? | Open the account-creation form → note every field and whether it is required → look for tick boxes, marketing opt-ins and links to the policies. | Required and optional fields; any consent control and whether it is pre-ticked; whether sign-up can finish without accepting marketing | Done on web shop and app (1a, 1b) |
-| T4 | Can choices be changed later? | In the account settings, look for marketing or notification preferences and a delete-account option. | Which controls exist in the app, and which need an email to ReMeal | Done in app, as guest and signed in (1b) |
+| T1 | Can a guest place an order? | Continue as guest → open a listing → add to cart → go to checkout. Stop before payment. | The exact screen where the app asks for sign-in, if it does, and what it asks for | Web shop and app (1a, 1b) |
+| T2 | Does the app work with location denied? | Clear app data → choose “Use Current Location” → tap “Don’t allow” on the Android prompt → try to browse and add to cart. Repeat with “Set From Map”. | Whether the app blocks, repeats the prompt, or falls back to the default location; whether a manual area or address can be entered | Web shop and app (1a, 1b) |
+| T3 | What consent options does the sign-up form offer? | Open the account-creation form → note every field and whether it is required → look for tick boxes, marketing opt-ins and links to the policies. | Required and optional fields; any consent control and whether it is pre-ticked; whether sign-up can finish without accepting marketing | Web shop and app (1a, 1b) |
+| T4 | Can choices be changed later? | In the account settings, look for marketing or notification preferences and a delete-account option. | Which controls exist in the app, and which need an email to ReMeal | App, as guest and signed in (1b) |
 
-T4 is new. The Privacy Notice says withdrawal and deletion requests go by email, and the Malay version mentions app settings for marketing preferences, so the app itself needs checking.
+T4 was added because the Privacy Notice says withdrawal and deletion requests go by email, while the Malay version mentions app settings for marketing preferences.
 
-We will not submit real identity documents or payment card details, and we will not place an order only to test privacy behaviour.
+We did not submit real identity documents or payment card details, and did not place an order only to test privacy behaviour.
 
 ## 1a. Web shop results (15 November 2026)
 
-ReMeal also runs a public web shop at https://remeal.app/shop/stores. The tests below were run there in a desktop browser with no account and with the browser's location permission already denied. They do not replace the Android tests above, because the web shop and the app may behave differently. The behaviour was checked again on 26 November 2026 and screenshots [w01](../appendix/screenshots/part2-privacy/w01-shop-default-location.jpg)–[w04](../appendix/screenshots/part2-privacy/w04-signup-form.jpg) were captured then; the results had not changed.
+ReMeal also runs a public web shop at https://remeal.app/shop/stores. The tests below were run there in a desktop browser with no account and with the browser's location permission already denied. The web shop and the app can behave differently, so the Android results are reported separately in 1b. The behaviour was checked again on 26 November 2026 and screenshots [w01](../appendix/screenshots/part2-privacy/w01-shop-default-location.jpg)–[w04](../appendix/screenshots/part2-privacy/w04-signup-form.jpg) were captured then; the results had not changed.
 
 | Test | What happened on the web shop | Screenshots |
 |---|---|---|
@@ -46,7 +46,7 @@ Run on ReMeal 1.1.19 from Google Play, on an Android Studio emulator (Pixel 7a p
 
 The app and the web shop differ on guests: the app lets a guest fill a cart, while the web shop sends a guest to log-in at “Add to cart”.
 
-## 2. Document findings so far
+## 2. Document findings
 
 Read on 12 November 2026 from the live Privacy Notice (last updated 9 June 2024) and Terms and Conditions (last updated 21 May 2024).
 
@@ -54,12 +54,12 @@ Read on 12 November 2026 from the live Privacy Notice (last updated 9 June 2024)
 |---|---|---|
 | The Terms say an account is needed to use the Platform, and the word “guest” does not appear. The app offers guest access. | Terms § 2.1; Fig. A1 | The documents and the app disagree about who can use the service. |
 | Consent is attached to providing data and to accessing the Platform. | Notice preamble; Terms §§ 1.0, 11.0 | No separate act of consent is described. |
-| The Notice lists selfie images for identity checks, device identifiers such as IMEI, emergency contacts, and sharing with credit bureaus. | Notice §§ 1.A–1.C, 3.C | We saw no feature using these in the Part 1 walkthrough. To be checked again in T3. |
+| The Notice lists selfie images for identity checks, device identifiers such as IMEI, emergency contacts, and sharing with credit bureaus. | Notice §§ 1.A–1.C, 3.C | No feature we saw in the Part 1 walkthrough or in tests T1–T4 used them. |
 | Health information that a user volunteers, with allergies given as the example, is processed on “legitimate interests”. | Notice § 1.D | Health data is sensitive personal data under the PDPA. In-app messages are also collected (§ 1.B). |
 | Withdrawal of consent and other requests go to a data protection officer by email. Account deletion is also by email. | Notice §§ 8, 10; Terms § 2.2 | Consent is given in the app, but withdrawn outside it. |
-| Marketing can arrive by SMS, WhatsApp, push notification, call or email, with an unsubscribe link as the opt-out. | Notice § 2.F | Compare with what T3 and T4 show. |
+| Marketing can arrive by SMS, WhatsApp, push notification, call or email, with an unsubscribe link as the opt-out. | Notice § 2.F | In the app, “Marketing Notifications” was on by default (T4). |
 | The Notice is published in English and Bahasa Malaysia. | Notice, both versions | Positive finding. |
-| The Malay version appears to add details that the English version lacks, such as app settings for marketing preferences. | Notice § 2.F (Malay) | To confirm with a side-by-side screenshot before using. |
+| The Malay version appears to add details that the English version lacks, such as app settings for marketing preferences. | Notice § 2.F (Malay) | Not confirmed side by side, so not relied on in the analysis. |
 | No retention period is stated; data is kept as long as “necessary”. | Notice § 4 | Users cannot tell how long location or order history is kept. |
 
 ## 3. Comparison with the PDPA
@@ -68,10 +68,10 @@ The amendment provisions below were checked against Act A1727 and the commenceme
 
 | Provision | Requirement in brief | ReMeal's documents | Our reading |
 |---|---|---|---|
-| s 6, General Principle | Consent to processing; data should be needed for a lawful purpose and not excessive | Consent tied to use of the Platform; wide list of data categories | Open. Depends on T3. |
+| s 6, General Principle | Consent to processing; data should be needed for a lawful purpose and not excessive | Consent tied to use of the Platform; wide list of data categories | Consent is bundled with sign-up (T3), and marketing is on by default (T4). |
 | s 7, Notice and Choice | Written notice of purposes, disclosures and how to limit processing, in the national and English languages | Bilingual notice; limiting processing is mostly by email | Language requirement appears met. Choice is weak. |
 | s 38, Withdrawal of consent | A data subject may withdraw consent by written notice | Email to the data protection officer | Appears consistent with the Act, but not easy to use. |
-| s 40, Sensitive personal data | Sensitive data such as health information only on listed conditions, mainly explicit consent; establishing, exercising or defending legal rights is also listed | Volunteered health data processed on “legitimate interests” | Possible gap. Needs care: we are comparing texts, not giving legal advice. |
+| s 40, Sensitive personal data | Sensitive data such as health information only on listed conditions, mainly explicit consent; establishing, exercising or defending legal rights is also listed | Volunteered health data processed on “legitimate interests” | Possible gap. We compare texts; this is not a legal finding. |
 | Regs 2013, reg 3(1)–(2), Form of consent | Consent in a form that can be recorded; where the consent form also concerns another matter, the consent request must be “presented distinguishable in its appearance” | One line under the sign-up button covers the Terms and the Privacy Notice together; no separate consent control ([e13](../appendix/screenshots/part2-privacy/e13-signup-form-lower.png), [w04](../appendix/screenshots/part2-privacy/w04-signup-form.jpg)) | Possible gap. Whether one line counts as a distinguishable request is a legal question. |
 | Regs 2013, reg 3(3), Under-18s | Parental consent where the data subject is under 18 | Terms say users under 18 need parental consent, but neither sign-up form asks for age | Noted only; we did not test what happens for a minor. |
 | Regs 2013, reg 4, Contact details | The notice must give at least the contact person’s designation, a phone number, and an email address if any | § 10 names a data protection officer and gives a general email (info@remeal.app); no phone number ([w05](../appendix/screenshots/part2-privacy/w05-notice-contact-section.jpg)) | Possible gap. The web shop’s footer has a WhatsApp chat link, but that is not part of the Notice. |
@@ -80,7 +80,7 @@ The amendment provisions below were checked against Act A1727 and the commenceme
 | s 43A, Data portability (in force 1 June 2025) | A data subject may ask for data to be sent to another controller | A similar right is described in § 8 | Appears covered. |
 | s 129, Transfers abroad (amended 1 April 2025) | Transfers allowed to places with similar law or adequate protection, among other conditions | Overseas transfer stated, no countries named | Cannot verify. |
 
-## 4. Sources to add to the reference list
+## References
 
 - Personal Data Protection Act 2010 (Malaysia), Act 709. https://www.pdp.gov.my/en/akta/pdp-act-2010-en/
 - Personal Data Protection (Amendment) Act 2024 (Malaysia), Act A1727. https://www.pdp.gov.my/wp-content/uploads/2024/11/Act-A1727.pdf

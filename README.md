@@ -14,19 +14,19 @@
 
 | Sections | File |
 |---|---|
-| 1–3, 7–8, References | This README |
+| 1–3, 7, References | This README |
 | 4.1/5.1 | [Privacy](issues/privacy.md) |
 | 4.2/5.2 | [Refunds](issues/refunds.md) |
 | 4.3/5.3/5.4 | [Food and allergens](issues/food-listings-and-allergens.md) |
 | 6 | [Ethics](ethical-analysis.md) |
 | Appendix | [Screenshots](appendix/screenshot-evidence.md) |
 
-### Part 2 Drafts
+### Part 2 Sections
 
 | Issue | File |
 |---|---|
-| Introduction and ethical analysis | [Coordinator draft](part2/part2-coordinator-draft.md) |
-| Privacy | [Analysis](part2/privacy.md) · [Evidence and PDPA comparison](part2/privacy-evidence-plan.md) |
+| Introduction and ethical analysis | [Ethical analysis](part2/part2-coordinator-draft.md) |
+| Privacy | [Analysis](part2/privacy.md) · [Test log and PDPA comparison](part2/privacy-test-log.md) |
 | Refunds | [Refunds](part2/refunds.md) |
 | Descriptions and photos | [Descriptions and photos](part2/descriptions-and-photos.md) |
 | Allergens | [Allergens](part2/allergens.md) |
@@ -83,10 +83,6 @@ We distinguish developer disclosures from verified behaviour. We did not inspect
 ## 7. Conclusion
 
 Our evidence raises concerns about meaningful data consent, cancellation information, ambiguous listings and inconsistent allergen disclosure. Customer-requested cancellation becomes non-refundable after acceptance, but other remedies remain possible. Our captured checkout screens showed no cancellation warning before payment; the payment stage remains untested. The observed gaps justify further investigation; they do not prove misuse, deception or injury.
-
-## 8. Plan for Part 2
-
-Test account and location choices, guest ordering, payment-stage disclosures and acceptance status. Expand listing and review samples; ask ReMeal about data and complaints. Compare findings with the PDPA 2010 as amended (Personal Data Protection Department, 2024), consumer rules and the Food Act 1983; apply both theories and Part 1 feedback. We will not place and cancel orders solely to test refunds, because that could harm vendors.
 
 ## Appendix
 

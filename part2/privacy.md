@@ -1,6 +1,6 @@
 # Part 2: Privacy and Personal Data
 
-[Report](../README.md) · [Part 1 privacy section](../issues/privacy.md) · [Evidence plan and test results](privacy-evidence-plan.md)
+[Report](../README.md) · [Part 1 privacy section](../issues/privacy.md) · [Privacy test log](privacy-test-log.md)
 
 ## SE Code Analysis: Privacy
 
@@ -8,45 +8,55 @@ We re-read ReMeal’s Privacy Notice and Terms on 12 November 2026, tested the w
 
 ### Clauses 3.12 and 1.06: documents that match the software — does not meet
 
-Clause 3.12 covers software “and related documents”, and clause 1.06 asks for fair, non-deceptive statements about software (IEEE-CS/ACM Joint Task Force, 1999). ReMeal’s documents misdescribe the app in both directions.
+Clause 3.12 covers software “and related documents”, and clause 1.06 asks for fair, non-deceptive statements about software (IEEE-CS/ACM Joint Task Force, 1999). ReMeal’s documents misdescribe the app in both directions (Table P1).
 
-They understate it in three places. The Terms say an account is needed to use the Platform and never mention guests (ReMeal, 2024b, § 2.1), yet in the app a guest can browse and fill a cart, and is stopped only at checkout ([e07](../appendix/screenshots/part2-privacy/e07-listing.png)–[e10](../appendix/screenshots/part2-privacy/e10-guest-checkout.png)). The Terms say accounts are deleted by email (§ 2.2), yet the Profile screen has a “Delete Account” button ([e24](../appendix/screenshots/part2-privacy/e24-profile.png)). They also list a phone number for registration, which neither sign-up form requests ([e12](../appendix/screenshots/part2-privacy/e12-signup-form.png)–[e13](../appendix/screenshots/part2-privacy/e13-signup-form-lower.png)).
+**Table P1.** What the documents say and what we saw
 
-The Notice overstates it. It lists selfie images, device identifiers such as IMEI, emergency contacts and sharing with credit bureaus (ReMeal, 2024a, §§ 1.A–1.C, 3.C), none of which matched a feature we saw. We found no sign this is deliberate, so we treat it as inaccurate documentation, not deception.
+| Document says | What we saw | Direction |
+|---|---|---|
+| An account is needed to use the Platform; guests are not mentioned (ReMeal, 2024b, § 2.1) | Guests can browse and fill a cart, and are stopped only at checkout ([e07](../appendix/screenshots/part2-privacy/e07-listing.png)–[e10](../appendix/screenshots/part2-privacy/e10-guest-checkout.png)) | Understates |
+| Accounts are deleted by email (§ 2.2) | The Profile screen has a “Delete Account” button ([e24](../appendix/screenshots/part2-privacy/e24-profile.png)) | Understates |
+| A phone number is collected at registration | Neither sign-up form asks for one ([e12](../appendix/screenshots/part2-privacy/e12-signup-form.png)–[e13](../appendix/screenshots/part2-privacy/e13-signup-form-lower.png), [w04](../appendix/screenshots/part2-privacy/w04-signup-form.jpg)) | Overstates |
+| Selfie images, device identifiers such as IMEI, emergency contacts, sharing with credit bureaus (ReMeal, 2024a, §§ 1.A–1.C, 3.C) | No feature we saw uses them | Overstates |
+
+We found no sign this is deliberate, so we treat it as inaccurate documentation, not deception.
 
 ### Clause 3.13: properly authorised data use — partly meets
 
-Clause 3.13 requires data to be used only “in ways properly authorized”. ReMeal treats using the Platform as consent (ReMeal, 2024b, § 1.0). The app’s sign-up form has no tick box, only a line saying that creating an account means agreeing to both documents ([e13](../appendix/screenshots/part2-privacy/e13-signup-form-lower.png)). The web shop’s form has no consent wording ([w04](../appendix/screenshots/part2-privacy/w04-signup-form.jpg)), and the shop set analytics cookies before any choice was offered. The Personal Data Protection Regulations 2013 require consent sought alongside another matter to be “presented distinguishable in its appearance” (reg 3(2)), which one line covering both documents does not clearly do.
+Clause 3.13 requires data to be used only “in ways properly authorized”. ReMeal treats using the Platform as consent (ReMeal, 2024b, § 1.0). The app’s sign-up form has no tick box, only a line saying that creating an account means agreeing to both documents ([e13](../appendix/screenshots/part2-privacy/e13-signup-form-lower.png)); the web shop’s form has no consent wording at all ([w04](../appendix/screenshots/part2-privacy/w04-signup-form.jpg)), and the shop set analytics cookies before any choice was offered. Regulation 3(2) of the Personal Data Protection Regulations 2013 requires consent sought alongside another matter to be “presented distinguishable in its appearance”, which one line covering both documents does not clearly do.
 
-Marketing shows the weakness most clearly. In our test account, “Marketing Notifications” was already switched on when we first opened the settings ([e23](../appendix/screenshots/part2-privacy/e23-notification-settings-signed-in.png)). The PDPA requires consent for processing (Personal Data Protection Act 2010, s 6(1)) and requires a “clear and readily accessible means” to exercise choice (s 7(3)). A switch that starts on, inside the Account tab, treats silence as agreement.
+Marketing shows the weakness most clearly. In our test account, “Marketing Notifications” was already on when we first opened the settings ([e23](../appendix/screenshots/part2-privacy/e23-notification-settings-signed-in.png)). The PDPA requires consent (Personal Data Protection Act 2010, s 6(1)) and a “clear and readily accessible means” to exercise choice (s 7(3)). A switch that starts on treats silence as agreement.
 
-Health data needs separate care. The Notice processes volunteered allergy details on “legitimate interests” (§ 1.D; Fig. A6), but section 40 allows sensitive data only on listed conditions, mainly explicit consent, and legitimate interests is not one of them. Because the Terms send customers to vendors for allergen information (§ 5.3), following that advice may put health data into chat.
+Health data needs separate care. The Notice processes volunteered allergy details on “legitimate interests” (§ 1.D), but section 40 allows sensitive data only on listed conditions, mainly explicit consent. Because the Terms send customers to vendors for allergen information (§ 5.3), following that advice may put health data into chat.
 
 ### Clause 1.03: software that does not diminish privacy — largely meets
 
-Part 1 noted that providing a location and granting device access are different; the tests show why this matters. The Terms only require customers to “provide your location” so that nearby vendors can be shown (ReMeal, 2024b, § 5.5). That can be an area chosen once on a map. Device access is different: Android’s permission lets the app read the phone’s GPS whenever it is in use, and because ReMeal requests precise location, the prompt pre-selected “Precise” ([e03](../appendix/screenshots/part2-privacy/e03-location-prompt.png)).
-
-ReMeal treats device access as optional. After we refused it, the app opened at a default Kuala Lumpur address, “Set From Map” let us pick any area ([e04](../appendix/screenshots/part2-privacy/e04-after-deny.png)–[e06](../appendix/screenshots/part2-privacy/e06-home-default-location.png), [e19](../appendix/screenshots/part2-privacy/e19-set-from-map.png)), and the selector only said that location access gives “a greater experience” ([e18](../appendix/screenshots/part2-privacy/e18-location-selector.png)). Customers can therefore meet the Terms with far less data, which supports clause 1.03. The weaker point came next: the app asked for notifications straight after the refusal and kept a banner urging users to enable them ([e05](../appendix/screenshots/part2-privacy/e05-after-notif-deny.png)–[e06](../appendix/screenshots/part2-privacy/e06-home-default-location.png)).
+The Terms only require customers to “provide your location” so nearby vendors can be shown (ReMeal, 2024b, § 5.5). That can be an area picked once on a map; device access instead lets the app read the phone’s GPS whenever it is in use, and the prompt pre-selected “Precise” ([e03](../appendix/screenshots/part2-privacy/e03-location-prompt.png)). ReMeal treats device access as optional: after we refused it, the app opened at a default Kuala Lumpur address and “Set From Map” let us choose any area ([e04](../appendix/screenshots/part2-privacy/e04-after-deny.png)–[e06](../appendix/screenshots/part2-privacy/e06-home-default-location.png), [e19](../appendix/screenshots/part2-privacy/e19-set-from-map.png)). Customers can therefore meet the Terms with far less data. The weaker point came next: the app asked for notifications straight after the refusal and kept a banner urging users to enable them ([e05](../appendix/screenshots/part2-privacy/e05-after-notif-deny.png)–[e06](../appendix/screenshots/part2-privacy/e06-home-default-location.png)).
 
 ### Comparison with similar apps
 
-Al Rezan et al. (2025, pp. 137–141) assessed the terms and privacy policies of nine Malaysian food delivery apps, including Grab, Foodpanda and Lalamove. None offered separate approvals for different parts of the agreement, five described a right to withdraw consent, and three dated their documents. ReMeal shares the first weakness but does better on the other two: its Notice describes withdrawal (§ 8), and both documents are dated. That study examined documents only. Our tests show that ReMeal’s documents and app do not always match, so a document review alone can misjudge an app.
+Al Rezan et al. (2025, pp. 137–141) assessed the terms and privacy policies of nine Malaysian food delivery apps, including Grab and Foodpanda. None offered separate approvals, five described a right to withdraw consent, and three dated their documents. ReMeal shares the first weakness but describes withdrawal (§ 8) and dates both documents. That study examined documents only; our tests show a document review alone can misjudge an app.
 
 ### Clause 6.06 and where the Code stops
 
-Clause 6.06 asks engineers to obey the law, and on paper ReMeal may do so. Its Notice is bilingual as section 7(3) requires, although it gives only a general email address for its data protection officer, not the phone number that regulation 4 lists ([w05](../appendix/screenshots/part2-privacy/w05-notice-contact-section.jpg)). Withdrawal by email fits section 38, which allows withdrawal “by notice in writing”, and users can stop direct marketing under section 43.
+On paper ReMeal may obey the law, as clause 6.06 asks. Its Notice is bilingual, withdrawal by email fits section 38, and users can stop direct marketing under section 43; it gives only an email for its data protection officer, not the phone number regulation 4 lists ([w05](../appendix/screenshots/part2-privacy/w05-notice-contact-section.jpg)). Default-on marketing can still be lawful and treat silence as consent, and the Code does not say whether a privacy choice should start on or off (see Section 6). We found no evidence that personal data was misused.
 
-This is where the Code is insufficient. Default-on marketing can be lawful and still treat silence as consent, and the Code does not say whether a privacy choice should start on or off. That decision also belongs to product managers rather than engineers. Section 6 weighs this choice using utilitarian and Kantian reasoning.
+### Affected Stakeholders
 
-Across these clauses, we found no evidence that personal data was misused.
+| Stakeholder | How the privacy issue affects them | Example from our evidence |
+|---|---|---|
+| Customers who sign up | Agree to both documents in one step and receive marketing unless they find the switch | Marketing on by default ([e23](../appendix/screenshots/part2-privacy/e23-notification-settings-signed-in.png)) |
+| Customers with allergies | May share health data in chat on a weak legal basis | Terms § 5.3 sends them to vendors; Notice § 1.D cites legitimate interests |
+| Guests | Can use most of the app without an account, but the Terms do not say so | Guest cart ([e10](../appendix/screenshots/part2-privacy/e10-guest-checkout.png)) |
+| Vendors | Receive customer messages that may contain health details | Chat route in Terms § 5.3 |
+| ReMeal’s engineers and product managers | Write the documents and choose the defaults | Notice lists features the app does not have (Table P1) |
+| Personal Data Protection Commissioner | Relies on accurate notices to judge compliance | Missing DPO phone number ([w05](../appendix/screenshots/part2-privacy/w05-notice-contact-section.jpg)) |
 
 ## Critical Reflection
 
-Testing corrected our Part 1 view. Part 1 gave location the most attention, but the app already offers the choice we planned to recommend; the sign-up and marketing defaults proved weaker. Our privacy recommendation should move from location to consent defaults.
+Testing corrected our Part 1 view. Part 1 focused on location, but the app already offers the choice we planned to recommend; the sign-up and marketing defaults proved weaker, so our recommendation moves to consent defaults.
 
-Our evidence has limits. We tested an emulator and a desktop browser, not a physical phone, and could not see what the app sends or stores. We did not press “Delete Account”, so deletion itself is untested. Our PDPA comparison sets ReMeal’s wording beside the Act; it is not a legal finding.
-
-Our method had a cost. Testing the settings meant giving ReMeal a name and email, so the review handed data to the system it assessed. Because we went looking for problems, we also recorded what ReMeal does well: guest browsing, working without device location and a bilingual Notice.
+Our evidence has limits. We tested an emulator and a desktop browser, could not see what the app sends or stores, and did not press “Delete Account”. Our PDPA comparison is not a legal finding. Testing also meant giving ReMeal a name and email, so the review handed data to the system it assessed; because we went looking for problems, we also recorded what ReMeal does well.
 
 ## References
 
