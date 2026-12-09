@@ -1,4 +1,6 @@
-## Recommendations
+# Part 2 — Recommendations
+
+[Back to the report](../README.md)
 
 **Privacy.** Marketing notifications should be switched off by default, with a separate opt-in during sign-up. The test account already had marketing notifications enabled ([e23](../appendix/screenshots/part2-privacy/e23-notification-settings-signed-in.png)). Users should also be able to change their preference easily in settings. This respects informed consent under Kantian deontology rather than treating silence as agreement.
 

@@ -4,7 +4,7 @@
 
 ## New Evidence: Allergen Survey of All Public Listings
 
-Part 1 reviewed four listings from two stores. To test whether its gaps are typical, on 12 November 2026 we recorded the allergen wording of every listing, sold-out items included, at all 18 stores on ReMeal’s public web shop, with the location set to Kuala Lumpur (ReMeal, n.d.-e; Appendix, Table B1). The Android app shows the same free-text descriptions, with no allergen field on the listing sheet ([e07](../appendix/screenshots/part2-privacy/e07-listing.png)).
+Part 1 reviewed four listings from two stores. To test whether its gaps are typical, on 12 November 2026 we recorded the allergen wording of every listing, sold-out items included, at all 18 stores on ReMeal’s public web shop, with the location set to Kuala Lumpur (ReMeal, n.d.-d; Appendix, Table B1). The Android app shows the same free-text descriptions, with no allergen field on the listing sheet ([e07](../appendix/screenshots/part2-privacy/e07-listing.png)).
 
 **Table A1.** Allergen information across 178 listings
 
@@ -72,7 +72,7 @@ Part 1 looked at four listings; the full survey shows the gap is platform-wide, 
 - Food Regulations 1985 (Malaysia), P.U. (A) 437/85. [Ministry of Health Malaysia](https://hq.moh.gov.my/fsq/peraturanperaturan-makanan-1985)
 - IEEE-CS/ACM Joint Task Force. (1999). *Software Engineering Code of Ethics and Professional Practice*. https://www.computer.org/education/code-of-ethics
 - Obar, J. A., & Oeldorf-Hirsch, A. (2020). The biggest lie on the internet: Ignoring the privacy policies and terms of service policies of social networking services. *Information, Communication & Society, 23*(1), 128–147. https://doi.org/10.1080/1369118X.2018.1486870
-- ReMeal. (n.d.-e). *Stores* [Web shop store and listing pages]. Retrieved 12 November 2026, from https://remeal.app/shop/stores
+- ReMeal. (n.d.-d). *Stores* [Web shop store and listing pages]. Retrieved 12 November 2026, from https://remeal.app/shop/stores
 - ReMeal. (2024b). *Terms and Conditions*. Last updated 21 May 2024. https://remeal.app/terms-and-conditions
 - Soon, J. M. (2018). Food allergen labelling: “May contain” evidence from Malaysia. *Food Research International, 108*, 455–464. https://doi.org/10.1016/j.foodres.2018.03.068
 - Tan, A. L., Trupp, A., & Tan, J. X. (2023). Dining out safely with food allergies: A comparative perspective from restaurant managers and servers in Malaysia. *International Food Research Journal, 30*(3), 750–763. https://doi.org/10.47836/ifrj.30.3.17

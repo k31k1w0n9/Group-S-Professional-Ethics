@@ -51,7 +51,7 @@ Table D1 records missing or incomplete ingredient information in 14 listings (1,
 
 **Claim.** ReMeal’s listing form could help customers judge a Mystery Bag by letting vendors state what they can guarantee even when the contents vary.
 
-**Evidence.** ReMeal’s *Listing your Products* guide asks vendors to describe the type and value of food customers can expect and to upload a clear product image (ReMeal, n.d.-f, §§ 1–2; [d21](../appendix/screenshots/part2-descriptions-and-photos/ReMeal-seller-guide.png)). Listing 1 promises at least RM 30 in original retail value per bag. Listing 14 displays a selling price of RM 13 and an original price of RM 25. Its description identifies the contents as assorted pastries but gives no portion size or explicit minimum value per bag ([d14](../appendix/screenshots/part2-descriptions-and-photos/14-pastries-mystery-bag.jpg)).
+**Evidence.** ReMeal’s *Listing your Products* guide asks vendors to describe the type and value of food customers can expect and to upload a clear product image (ReMeal, n.d.-e, §§ 1–2; [d21](../appendix/screenshots/part2-descriptions-and-photos/ReMeal-seller-guide.png)). Listing 1 promises at least RM 30 in original retail value per bag. Listing 14 displays a selling price of RM 13 and an original price of RM 25. Its description identifies the contents as assorted pastries but gives no portion size or explicit minimum value per bag ([d14](../appendix/screenshots/part2-descriptions-and-photos/14-pastries-mystery-bag.jpg)).
 
 **Reasoning.** Clause 3.01 asks engineers to make significant trade-offs clear (IEEE-CS/ACM Joint Task Force, 1999). Requiring vendors to list every pastry would give customers more detail, but vendors would have to update the listing whenever their surplus changed. Listing 1 shows how a minimum value can give customers a useful guarantee across different assortments. A form that lets vendors specify a minimum value or a portion size could make that commitment visible before customers order.
 
@@ -78,4 +78,4 @@ In Part 2, we reviewed a new sample of 20 listings covering a wider range of foo
 
 - IEEE-CS/ACM Joint Task Force. (1999). *Software Engineering Code of Ethics and Professional Practice*. https://www.computer.org/education/code-of-ethics
 - ReMeal. (2024b). *Terms and Conditions*. Last updated 21 May 2024. https://remeal.app/terms-and-conditions
-- ReMeal. (n.d.-f). *Listing your Products* [Seller guide]. https://remeal.app/guides/listing-your-products
+- ReMeal. (n.d.-e). *Listing your Products* [Seller guide]. https://remeal.app/guides/listing-your-products

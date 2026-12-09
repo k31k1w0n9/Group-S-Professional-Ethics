@@ -14,11 +14,11 @@ We contacted ReMeal to clarify its cancellation policy, order acceptance and ref
 
 ReMeal explained that vendors set aside food for customers once an order is accepted. The restriction protects this commitment and aims to minimise food waste (ReMeal Customer Support, personal communication, 5 December 2026; [r01](../appendix/screenshots/part2-refunds/r01-remeal-support-response.png)).
 
-The seller guide states that unpaid orders are cancelled after ten minutes and reserved inventory is restored. Paid orders become Open, and vendors are instructed to prepare them (ReMeal, n.d.-c).
+The seller guide states that unpaid orders are cancelled after ten minutes and reserved inventory is restored. Paid orders become Open, and vendors are instructed to prepare them (ReMeal, n.d.-b).
 
 ReMeal confirmed that order confirmation is sent by email and through the app, where customers can track their orders. Neither its response nor the seller guide establishes whether customers are separately notified when vendor acceptance makes cancellation non-refundable.
 
-Customers can submit refund requests for missing or incorrect items through the app. ReMeal investigates and liaises with vendors ([r01](../appendix/screenshots/part2-refunds/r01-remeal-support-response.png)). Its seller documentation describes full refunds for cancelled orders and partial refunds for unfulfilled items. Platform fees are adjusted after partial refunds, and fully refunded orders incur no ReMeal fee. Refunds after completion are processed by ReMeal and may reduce the vendor's balance (ReMeal, n.d.-d).
+Customers can submit refund requests for missing or incorrect items through the app. ReMeal investigates and liaises with vendors ([r01](../appendix/screenshots/part2-refunds/r01-remeal-support-response.png)). Its seller documentation describes full refunds for cancelled orders and partial refunds for unfulfilled items. Platform fees are adjusted after partial refunds, and fully refunded orders incur no ReMeal fee. Refunds after completion are processed by ReMeal and may reduce the vendor's balance (ReMeal, n.d.-c).
 
 ## Comparison with Too Good To Go
 
@@ -59,12 +59,12 @@ The Consumer Protection (Electronic Trade Transaction) Regulations 2024 require 
 | Stakeholder | Feature or practice | Potential effect | Evidence |
 |---|---|---|---|
 | Customers (direct) | Cancellation restriction and refund requests | Financial loss following voluntary cancellation; access to support for order problems | Terms §§ 5.7–5.8; Figs. A18–A20; r01 |
-| Vendors (business partners) | Reservation and preparation of accepted orders | Protection from late cancellations, lost sales and wasted stock | ReMeal, n.d.-c; r01 |
-| Kitchen staff (workers) | Preparing accepted orders | Wasted preparation time and labour if orders are cancelled | ReMeal, n.d.-c |
-| ReMeal management and support staff (operator) | Refund investigation and complaint handling | Responsibility for investigating requests and coordinating resolutions with vendors | ReMeal, n.d.-d; r01 |
+| Vendors (business partners) | Reservation and preparation of accepted orders | Protection from late cancellations, lost sales and wasted stock | ReMeal, n.d.-b; r01 |
+| Kitchen staff (workers) | Preparing accepted orders | Wasted preparation time and labour if orders are cancelled | ReMeal, n.d.-b |
+| ReMeal management and support staff (operator) | Refund investigation and complaint handling | Responsibility for investigating requests and coordinating resolutions with vendors | ReMeal, n.d.-c; r01 |
 | Software developers | Checkout, order status and refund interface design | Responsibility for communicating cancellation conditions and making support accessible | Figs. A18–A20; r01 |
-| Payment service providers | Payment and refund processing | Financial transaction and refund administration | ReMeal, n.d.-d |
-| Other customers (indirect) | Reserved inventory | Reduced availability while stock is reserved | ReMeal, n.d.-c |
+| Payment service providers | Payment and refund processing | Financial transaction and refund administration | ReMeal, n.d.-c |
+| Other customers (indirect) | Reserved inventory | Reduced availability while stock is reserved | ReMeal, n.d.-b |
 | Consumer protection authorities (indirect) | Marketplace disclosures and complaint mechanisms | Oversight of consumer protection requirements | Consumer Protection Regulations 2024 |
 
 ## Critical Reflection
@@ -81,8 +81,8 @@ We did not complete or cancel any orders, to avoid imposing unnecessary costs on
 - IEEE-CS/ACM Joint Task Force. (1999). *Software Engineering Code of Ethics and Professional Practice*. https://www.computer.org/education/code-of-ethics
 - Kant, I. (1998). *Groundwork of the metaphysics of morals* (M. Gregor, Trans.). Cambridge University Press. (Original work published 1785)
 - Mill, J. S. (1863). *Utilitarianism*. Parker, Son, and Bourn.
-- ReMeal. (n.d.-c). *Making your first sale*. https://remeal.app/guides/making-your-first-sale
-- ReMeal. (n.d.-d). *Refunds and payouts*. https://remeal.app/guides/refunds-and-payouts
+- ReMeal. (n.d.-b). *Making your first sale*. https://remeal.app/guides/making-your-first-sale
+- ReMeal. (n.d.-c). *Refunds and payouts*. https://remeal.app/guides/refunds-and-payouts
 - ReMeal. (2024b). *Terms and Conditions*. https://remeal.app/terms-and-conditions
 - Too Good To Go. (2024). *User terms*. https://www.toogoodtogo.com/en-gb/legal/terms-and-conditions-using-the-app
 - Yang, L., & Yu, M. (2026). Too Good To Go: Combating food waste with surprise clearance. *Management Science, 72*(3), 2307–2325. https://doi.org/10.1287/mnsc.2023.03001
