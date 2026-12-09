@@ -1,7 +1,8 @@
-# Part2 - Descriptions and Photos (draft)
-[Report](../README.md) · [Part 1 privacy section](../issues/privacy.md)· [Evidence plan and test results](privacy-evidence-plan.md)
+# Part2 - Descriptions and Photos
 
-In Part 1, we reviewed four ReMeal listings and found that some descriptions gave limited information about what was included. To investigate these issues further, we recorded 20 listings on 26, 27 and 28 November and 4 December 2026. The sample included mystery bags, dine-in offers, meals, drinks, desserts, bread & pastries and snacks. In addition to examining the specific details in each description, we compared whether the photo matched the description. We also investigated which customers might be affected by discrepancies between descriptions and photographs and the potential impact of these discrepancies on their expectations and ordering decisions.
+[Back to the report](../README.md) · [Part 1 food descriptions and photos](../issues/food-listings-and-allergens.md#53-food-descriptions-and-photos)
+
+In Part 1, we reviewed four ReMeal listings and found that some descriptions left the contents unclear. Across 20 listings recorded on 26, 27 and 28 November and 4 December 2026, we compared the descriptions with the photos to see what customers could tell about ingredients and portions before ordering.
 
 ## Observed Food Listing
 | No. | Listing title / store name | Observed date | ReMeal category | Available time | Price / discount | Description details | description missing or unclear | Photo vs. description |
@@ -30,30 +31,21 @@ In Part 1, we reviewed four ReMeal listings and found that some descriptions gav
 *(Table 1)*
 
 ### Findings from Table 1
-Of the 20 listings, only Listings 6 and 20 included an explicit allergen statement. For 14 listings (1, 2, 4, 5, 7–10 and 13–18), Table 1 records both ingredient information and an explicit allergen statement as missing or incomplete. Some descriptions were unclear or did not match the other purchase details. For Pistachio Financier and Flat Croissant, the collection time was listed as 16:00–21:30, while the descriptions stated that the 50% discount applied after 18:00 (Listings 6 and 20). In 7 listings, the photo showed the main item described and the observation table recorded no obvious discrepancy (Listings 3, 6, 12, 13, 17, 19 and 20). Other photos left some details unclear. For example, Listing 2 shows several servings of takoyaki without identifying which portion represents one box. In Listings 4 and 9, the photos show several buffet dishes that the descriptions do not name.
+Table 1 records missing or incomplete ingredient information in 14 listings (1, 2, 4, 5, 7–10 and 13–18). Listing 5 showed a photo of the Red Velvet Mini cake without a written description ([Fig. 5](../appendix/screenshots/part2-descriptions-and-photos/05-red-velvet-mini.jpg)). For Listings 6 and 20, the collection time was listed as 16:00–21:30, while the descriptions stated that the 50% discount applied after 18:00. In 7 listings, the photo showed the main item described and the observation table recorded no obvious discrepancy (Listings 3, 6, 12, 13, 17, 19 and 20). Other photos left some details unclear. For example, Listing 2 shows several servings of takoyaki without identifying which portion represents one box. In Listings 4 and 9, the photos show several buffet dishes that the descriptions do not name.
 
 ## SE Code analysis
 
-### Clause 1.04	- Disclose actual/potential dangers
-**Claim.** ReMeal warns customers about possible allergens in its Terms, but the listing pages do not make risk clear before customers order.
-
-**Evidence.** Section 5.3 states that ReMeal cannot guarantee that food sold by its vendors is free of allergens. It advises customers with allergies or dietary restrictions to contact the vendor before ordering (ReMeal, 2024b, § 5.3). Of the 20 listings in Table 1, only Listings 6 and 20 identified allergens. Listing 5 showed a photo of the Red Velvet Mini cake without a written description ([Fig. 5](../appendix/screenshots/part2-descriptions-and-photos/05-red-velvet-mini.jpg)).
-
-**Reasoning.** Clause 1.04 asks software engineers to disclose potential dangers to the people who may face them (IEEE-CS/ACM Joint Task Force, 1999). For ReMeal’s software team, one relevant design decision is where customers see the warning in § 5.3. A customer viewing Listing 5 can see what the cake looks like, yet the page gives them no ingredient information on which to base a decision.
-
-**Counterpoint.** Since vendors know which ingredients they use, ReMeal’s advice to contact them about allergens before ordering is reasonable.
-
-### Clause 1.06 — Fair and non-deceptive communication
+### Clause 1.06 — Fair and non-deceptive communication: partly meets
 
 **Claim.** ReMeal’s listing design can leave customers unsure how much food comes in one box when the photo and description give different impressions.
 
 **Evidence.** The Listing 2 description gives two possible quantities, five or twelve pieces, but the photo does not identify which serving corresponds to one box ([Fig. 2](../appendix/screenshots/part2-descriptions-and-photos/02-takoyaki-surprise-box.jpg)). Listing 16 states that one single box contains five pieces, but the box shown in the photo appears to contain a different number ([Fig. 16](../appendix/screenshots/part2-descriptions-and-photos/16-single-box-original.jpg)).
 
-**Reasoning.** Clause 1.06 calls for fair communication and avoidance of deception in statements about software and related documents (IEEE-CS/ACM Joint Task Force, 1999). ReMeal places the vendor’s images beside the description on the screen where customers choose how many products to order. In Listing 2, the customer knows the two possible quantities but still cannot tell what either option looks like. In Listing 16, the difference between the photo and description can leave customers unsure how many pieces in one box. 
+**Reasoning.** Clause 1.06 calls for fair communication and avoidance of deception in statements about software and related documents (IEEE-CS/ACM Joint Task Force, 1999). The written quantities give customers a reference, but the photos beside them can still leave customers unsure what one box looks like when deciding how many to order.
 
-**Counterpoint.** ReMeal states that it does not guarantee the accuracy or completeness of information displayed in vendors’ listings, including photos (ReMeal, 2024b, § 9.3). The written quantities still give customers a reference when ordering.
+**Counterpoint.** ReMeal states that it does not guarantee the accuracy or completeness of information displayed in vendors’ listings, including photos (ReMeal, 2024b, § 9.3).
 
-### Clause 3.01 — Making significant trade-offs clear
+### Clause 3.01 — Making significant trade-offs clear: partly meets
 
 **Claim.** ReMeal’s listing form could help customers judge a Mystery Bag by letting vendors state what they can guarantee even when the contents vary.
 
@@ -66,10 +58,18 @@ Of the 20 listings, only Listings 6 and 20 included an explicit allergen stateme
 ## Stakeholders affected
 | Stakeholder | Listing feature or practice | Potential effect | Evidence |
 |---|---|---|---|
-| Customers deciding how much food to order | A listing can show several servings in one photo. | Customers may find it difficult to judge what one box looks like before deciding how many to order. | Listing 2 offers five or twelve pieces depending on availability, but the photo does not identify which serving represents one box. |
-| Customers with food allergies | Only two of the 20 descriptions reviewed explicitly identified allergens. | When a listing gives no allergen information, customers may need to ask the vendor about ingredients before deciding whether to order. | Listings 6 and 20 named allergens. Listing 5 showed a cake without a written description. ReMeal advises customers with allergies to contact the vendor before ordering (ReMeal, 2024b, § 5.3). |
-| Food vendors | Mystery bag contents vary with surplus stock | Vendors can sell surplus without promising fixed contents | Listing 1 states a minimum retail value of RM 30 |
-| ReMeal and its software team | The app displays photos alongside descriptions | Clear captions could help customers judge portion size | Listing 2 shows several servings without identifying which one represents a box |
-| Children for whom adults book meals | The buffet listing gives an age range but no dish names | Adults may struggle to tell whether the menu suits the child | Listing 4 specifies ages 6–12 and shows several dishes without naming them |
+| Customers deciding how much food to order(directly affected) | Portion details or photos do not always make clear how much food one order includes | Customers may difficult to judge one portion size before ordering | Listings 2, 14, 15 and 16 show unclear or inconsistent portion information |
+| Food vendors(directly affected) | Mystery bag contents vary with surplus stock | Vendors can sell surplus without promising fixed contents | Listings 1, 14, 15 and 18 offer surplus-dependent, assorted or randomly selected items |
+| ReMeal and its software team(indirectly affected) | The app displays photos alongside descriptions | Clear captions could help customers understand the listings | Listings 1, 2, 4, 5, 9, 11, 14, 15 and 16 show unclear portions, unnamed dishes, missing descriptions or photo-description differences |
+| Children for whom adults book meals(indirectly affected) | The buffet listing gives an age range but no dish names | Adults may struggle to tell whether the menu suits the child | Listing 4 specifies ages 6–12 and shows several dishes without naming them |
 
-Clear descriptions and photos help customers decide how much food to order and whether it suits the person who will eat it. Customers rely on listings to judge portion size, while people with food allergies and adults ordering for children may need more information before choosing a meal. For vendors, changing surplus stock can make exact contents difficult to predict. ReMeal’s software team could help by letting vendors state what they can guarantee and prompting customers to contact the vendor when allergen information is unavailable.
+Clear descriptions and photos help customers decide how much food to order and whether it suits the person who will eat it. Adults ordering for children may need more information about the dishes on offer. When surplus stock changes, ReMeal’s software team could let vendors state what they can guarantee, such as a minimum retail value or a portion range.
+
+## Critical Reflections
+In Part 2, we reviewed a new sample of 20 listings covering a wider range of food categories than in Part 1. We also compared each listing’s description with its photo. Since our review covered only what customers saw before ordering, we could not verify what they received.
+
+## References
+
+- IEEE-CS/ACM Joint Task Force. (1999). *Software Engineering Code of Ethics and Professional Practice*. https://www.computer.org/education/code-of-ethics
+- ReMeal. (2024b). *Terms and Conditions*. Last updated 21 May 2024. https://remeal.app/terms-and-conditions
+- ReMeal. (n.d.-f). *Listing your Products* [Seller guide]. https://remeal.app/guides/listing-your-products
