@@ -6,7 +6,7 @@
 
 Part 1 reviewed four listings from two stores. To test whether its gaps are typical, on 12 November 2026 we recorded the allergen wording of every listing, sold-out items included, at all 18 stores on ReMeal’s public web shop, with the location set to Kuala Lumpur (ReMeal, n.d.-e; Appendix, Table B1). The Android app shows the same free-text descriptions, with no allergen field on the listing sheet ([e07](../appendix/screenshots/part2-privacy/e07-listing.png)).
 
-**Table 5.1. Allergen information across 178 listings**
+**Table A1.** Allergen information across 178 listings
 
 | Measure | Result |
 |---|---|
@@ -16,15 +16,15 @@ Part 1 reviewed four listings from two stores. To test whether its gaps are typi
 | Listings sold specifically for children with no allergen statement | 13 of 13 |
 | Allergen statements with an unclear or contradictory meaning | 2 of 32 |
 
-Excluding one grocer’s 31 items (raw produce, rice and coffee), the share is 32 of 147 (22%). The 20 listings recorded for the descriptions section between 26 November and 4 December, several from stores outside our survey, show the same pattern: only two name allergens, both from Linkway Cafe, which shares Sunset Terrace’s hotel (Descriptions section, Table 1).
+Excluding one grocer’s 31 items (raw produce, rice and coffee), the share is 32 of 147 (22%). The 20 listings recorded for the descriptions section between 26 November and 4 December 2026, several from stores outside our survey, show the same pattern: only two name allergens, both from Linkway Cafe, which shares Sunset Terrace’s hotel (Descriptions section, [Table D1](descriptions-and-photos.md#new-evidence-observed-food-listings)).
 
 Allergen information is free text inside each description, so its format depends on the vendor. Sunset Terrace’s newer set meals separate “Contains” from “May contain” and warn of cross-contamination; its earlier menus do not say which applies. Two notes are unclear: “Shelfish,Dairy,Nuts,Gluten free” could mean the dish is free of all four or only of gluten, and another lists “shellfish (razor clam)” and then “no shellfish, fish, egg as ingredients”. Krem Tarik uses one consistent line, “Contains dairy”, once misspelt “diary”.
 
-Customers also cannot filter by allergen. On 29 November the web shop offered only course-type categories (Mystery Bags, Dine-In, Meals, Desserts and others) and a search box, and the app’s home screen is the same ([e06](../appendix/screenshots/part2-privacy/e06-home-default-location.png)). Search matches titles, not descriptions: “waffle” found 10 items, but “dairy”, “gluten” and “allergen” found none, although 12 Krem Tarik listings say “Contains dairy” ([a01](../appendix/screenshots/part2-allergens/a01-web-shop-categories.jpg)–[a05](../appendix/screenshots/part2-allergens/a05-listing-contains-dairy.png)).
+Customers also cannot filter by allergen. On 29 November 2026 the web shop offered only course-type categories (Mystery Bags, Dine-In, Meals, Desserts and others) and a search box, and the app’s home screen is the same ([e06](../appendix/screenshots/part2-privacy/e06-home-default-location.png)). Search matches titles, not descriptions: “waffle” found 10 items, but “dairy”, “gluten” and “allergen” found none, although 12 Krem Tarik listings say “Contains dairy” ([a01](../appendix/screenshots/part2-allergens/a01-web-shop-categories.jpg)–[a05](../appendix/screenshots/part2-allergens/a05-listing-contains-dairy.png)).
 
 Checkout adds no allergen warning ([Fig. A20](../appendix/screenshots/20-checkout-bottom.png)). The only place to mention an allergy is a free-text “Notes to Seller” box, and the Terms do not require a refund if such notes are not followed (ReMeal, 2024b, § 5.2). The out-of-stock option also defaults to “Replace with alternative if available”, so a customer may receive an item whose description they never read.
 
-## Analysis Using the SE Code
+## SE Code Analysis
 
 ### Clause 1.04 — Disclose potential dangers: partly meets
 
@@ -48,6 +48,8 @@ Checkout adds no allergen warning ([Fig. A20](../appendix/screenshots/20-checkou
 **Counterpoint.** Mystery items are uncertain by design, and customers can ask vendors. That shifts the burden to each customer, however, and we did not test how vendors answer, so the cost of asking is unmeasured.
 
 ## Stakeholders Affected
+
+**Table A2.** Stakeholders affected by allergen disclosure practices
 
 | Stakeholder | Feature or practice | Effect | Evidence |
 |---|---|---|---|

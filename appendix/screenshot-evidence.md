@@ -440,27 +440,27 @@ ReMeal 1.1.19 on an Android Studio emulator. There is no e20.
 
 | Code | What it shows |
 |---|---|
-| [d01](screenshots/part2-descriptions-and-photos/01-gula-cakery-mystery-bag.jpg) | Table 1, listing 1: Gula Cakery Mystery Bag |
-| [d02](screenshots/part2-descriptions-and-photos/02-takoyaki-surprise-box.jpg) | Table 1, listing 2: Takoyaki Surprise Box |
-| [d03](screenshots/part2-descriptions-and-photos/03-grill-nites-buffet.jpg) | Table 1, listing 3: Grill Nites Buffet (Adult) |
-| [d04](screenshots/part2-descriptions-and-photos/04-the-grand-dinner.jpg) | Table 1, listing 4: The Grand Dinner (Child) |
-| [d05](screenshots/part2-descriptions-and-photos/05-red-velvet-mini.jpg) | Table 1, listing 5: Red Velvet Mini |
-| [d06](screenshots/part2-descriptions-and-photos/06-pistachio-financier.jpg) | Table 1, listing 6: Pistachio Financier |
-| [d07a](screenshots/part2-descriptions-and-photos/07-1-jom-minum-petang.jpg) | Table 1, listing 7: Jom Minum Petang (part 1) |
-| [d07b](screenshots/part2-descriptions-and-photos/07-2-jom-minum-petang.jpg) | Table 1, listing 7: Jom Minum Petang (part 2) |
-| [d08](screenshots/part2-descriptions-and-photos/08-4pcs-assorted-premium-cupcakes.jpg) | Table 1, listing 8: 4 pcs Assorted Premium Cupcakes |
-| [d09](screenshots/part2-descriptions-and-photos/09-breakfast-dine-in-buffet.jpg) | Table 1, listing 9: Breakfast Dine-in Buffet (SeniorCitizen) |
-| [d10](screenshots/part2-descriptions-and-photos/10-buffet-in-a-box.jpg) | Table 1, listing 10: Buffet in a Box (Compartment Box) |
-| [d11](screenshots/part2-descriptions-and-photos/11-cantonese-styles-noodles.jpg) | Table 1, listing 11: Cantonese Styles Noodles with River Prawn |
-| [d12](screenshots/part2-descriptions-and-photos/12-egg-fried-rice.jpg) | Table 1, listing 12: Egg Fried Rice |
-| [d13](screenshots/part2-descriptions-and-photos/13-strawberry-rose-lychee-buttercake.jpg) | Table 1, listing 13: Strawberry Rose LycheeButtercake |
-| [d14](screenshots/part2-descriptions-and-photos/14-pastries-mystery-bag.jpg) | Table 1, listing 14: Pastries Mystery Bag |
-| [d15](screenshots/part2-descriptions-and-photos/15-mystery-gift-box.jpg) | Table 1, listing 15: Mystery Gift Box |
-| [d16](screenshots/part2-descriptions-and-photos/16-single-box-original.jpg) | Table 1, listing 16: Single Box Original |
-| [d17](screenshots/part2-descriptions-and-photos/17-family-box-cheese-and-spicy.jpg) | Table 1, listing 17: Family Box Cheese & Spicy |
-| [d18](screenshots/part2-descriptions-and-photos/18-surprise-me-cake.jpg) | Table 1, listing 18: Surprise Me Cake |
-| [d19](screenshots/part2-descriptions-and-photos/19-detox-drink.jpg) | Table 1, listing 19: Detox Drink (Apple Cider & GreenTea)500ml |
-| [d20](screenshots/part2-descriptions-and-photos/20-flat-croissant.jpg) | Table 1, listing 20: Flat Croissant |
+| [d01](screenshots/part2-descriptions-and-photos/01-gula-cakery-mystery-bag.jpg) | Table D1, listing 1: Gula Cakery Mystery Bag |
+| [d02](screenshots/part2-descriptions-and-photos/02-takoyaki-surprise-box.jpg) | Table D1, listing 2: Takoyaki Surprise Box |
+| [d03](screenshots/part2-descriptions-and-photos/03-grill-nites-buffet.jpg) | Table D1, listing 3: Grill Nites Buffet (Adult) |
+| [d04](screenshots/part2-descriptions-and-photos/04-the-grand-dinner.jpg) | Table D1, listing 4: The Grand Dinner (Child) |
+| [d05](screenshots/part2-descriptions-and-photos/05-red-velvet-mini.jpg) | Table D1, listing 5: Red Velvet Mini |
+| [d06](screenshots/part2-descriptions-and-photos/06-pistachio-financier.jpg) | Table D1, listing 6: Pistachio Financier |
+| [d07a](screenshots/part2-descriptions-and-photos/07-1-jom-minum-petang.jpg) | Table D1, listing 7: Jom Minum Petang (part 1) |
+| [d07b](screenshots/part2-descriptions-and-photos/07-2-jom-minum-petang.jpg) | Table D1, listing 7: Jom Minum Petang (part 2) |
+| [d08](screenshots/part2-descriptions-and-photos/08-4pcs-assorted-premium-cupcakes.jpg) | Table D1, listing 8: 4 pcs Assorted Premium Cupcakes |
+| [d09](screenshots/part2-descriptions-and-photos/09-breakfast-dine-in-buffet.jpg) | Table D1, listing 9: Breakfast Dine-in Buffet (Senior Citizen) |
+| [d10](screenshots/part2-descriptions-and-photos/10-buffet-in-a-box.jpg) | Table D1, listing 10: Buffet in a Box (Compartment Box) |
+| [d11](screenshots/part2-descriptions-and-photos/11-cantonese-styles-noodles.jpg) | Table D1, listing 11: Cantonese Styles Noodles with River Prawn |
+| [d12](screenshots/part2-descriptions-and-photos/12-egg-fried-rice.jpg) | Table D1, listing 12: Egg Fried Rice |
+| [d13](screenshots/part2-descriptions-and-photos/13-strawberry-rose-lychee-buttercake.jpg) | Table D1, listing 13: Strawberry Rose Lychee Buttercake |
+| [d14](screenshots/part2-descriptions-and-photos/14-pastries-mystery-bag.jpg) | Table D1, listing 14: Pastries Mystery Bag |
+| [d15](screenshots/part2-descriptions-and-photos/15-mystery-gift-box.jpg) | Table D1, listing 15: Mystery Gift Box |
+| [d16](screenshots/part2-descriptions-and-photos/16-single-box-original.jpg) | Table D1, listing 16: Single Box Original |
+| [d17](screenshots/part2-descriptions-and-photos/17-family-box-cheese-and-spicy.jpg) | Table D1, listing 17: Family Box Cheese & Spicy |
+| [d18](screenshots/part2-descriptions-and-photos/18-surprise-me-cake.jpg) | Table D1, listing 18: Surprise Me Cake |
+| [d19](screenshots/part2-descriptions-and-photos/19-detox-drink.jpg) | Table D1, listing 19: Detox Drink (Apple Cider & Green Tea) 500 ml |
+| [d20](screenshots/part2-descriptions-and-photos/20-flat-croissant.jpg) | Table D1, listing 20: Flat Croissant |
 | [d21](screenshots/part2-descriptions-and-photos/ReMeal-seller-guide.png) | ReMeal’s seller guide asks vendors to describe the type and value of food in a Mystery Bag and include a clear product photo. |
 
 ### Refunds and cancellations: customer support correspondence (5 December 2026)
