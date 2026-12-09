@@ -61,6 +61,10 @@ Checkout adds no allergen warning ([Fig. A20](../appendix/screenshots/20-checkou
 
 We recommend requiring every listing to carry one structured allergen choice (“Contains”, “May contain” or “Allergen information not provided”), which could also drive an allergen filter (see Recommendations).
 
+## Critical Reflection
+
+Part 1 looked at four listings; the full survey shows the gap is platform-wide, not limited to a few stores. The survey is a snapshot of the web shop on one day, and we did not ask vendors how they answer allergen questions, so the burden on customers is inferred rather than measured.
+
 ## References
 
 - Food Regulations 1985 (Malaysia), P.U. (A) 437/85. [Ministry of Health Malaysia](https://hq.moh.gov.my/fsq/peraturanperaturan-makanan-1985)
