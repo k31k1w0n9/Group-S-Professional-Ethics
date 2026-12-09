@@ -73,7 +73,7 @@ Our Part 1 findings emphasised the customer's potential financial loss. ReMeal's
 
 ## Limitations
 
-We did not place orders to avoid imposing unnecessary costs on vendors, so the payment stage, vendor acceptance notifications and refund process itself remain untested. ReMeal's email describes its intended process rather than independently verified outcomes.
+We did not complete or cancel any orders, to avoid imposing unnecessary costs on vendors, so the payment stage, vendor acceptance notifications and refund process itself remain untested. ReMeal's email describes its intended process rather than independently verified outcomes.
 
 ## References
 
