@@ -23,7 +23,7 @@ COMP3041 Professional Ethics in Computing · Group S · Part 2 Report
 | 4.4 Allergens and food safety | [part2/allergens.md](part2/allergens.md) |
 | 5 Ethical analysis: SE Code limits, similar systems, stakeholders and theories | [part2/ethical-analysis.md](part2/ethical-analysis.md) |
 | 6 Recommendations | [part2/recommendations.md](part2/recommendations.md) |
-| 7 Conclusion and references | This README |
+| 7 Critical reflection and conclusion; references | This README |
 | Appendices | [Screenshot evidence](appendix/screenshot-evidence.md) · [Privacy test log and PDPA comparison](part2/privacy-test-log.md) · [Allergen survey by store (Table B1)](part2/allergens.md#appendix-table-b1-allergen-statements-by-store-web-shop-12-november-2026) |
 | Part 1 report (preliminary investigation) | [part1-report.md](part1-report.md) |
 
@@ -35,7 +35,7 @@ In response to the Part 1 feedback, we separate providing a location from granti
 
 ## 2. System Overview
 
-ReMeal Sdn. Bhd.'s Malaysian app connects surplus-food vendors, such as hotels, cafés and bakeries, with customers, who buy discounted meals and "mystery bags" for collection, dine-in or delivery, depending on the vendor (ReMeal, n.d.-a). In December 2024 it had 16 active stores and 1,800 sign-ups (Kasinathan, 2024). We chose ReMeal because it can be tested hands-on and we found no academic study of its ethics. Its surplus model also raises its own questions: stock changes daily, so customers rely heavily on listings, and responsibility is shared between the platform and independent vendors.
+ReMeal Sdn. Bhd.'s Malaysian app connects surplus-food vendors, such as hotels, cafés and bakeries, with customers, who buy discounted meals and "mystery bags" for collection, dine-in or delivery, depending on the vendor (ReMeal, n.d.-a). Its audience is customers around Kuala Lumpur looking for cheaper meals, and vendors who would otherwise discard unsold food; in December 2024 it had 16 active stores and 1,800 sign-ups (Kasinathan, 2024). It is a small local example of the app-based surplus-food marketplaces, such as Too Good To Go, that use software to turn food waste into sales. We chose it because it can be tested hands-on and we found no academic study of its ethics. Its model raises its own questions: stock changes daily, so customers rely heavily on listings, and responsibility is shared between the platform and independent vendors.
 
 ## 3. Method
 
@@ -46,9 +46,9 @@ ReMeal Sdn. Bhd.'s Malaysian app connects surplus-food vendors, such as hotels, 
 | Descriptions and photos | 20 listings, each description compared with its photo | 26–28 November and 4 December 2026 |
 | Allergens | Allergen wording of all 178 listings at 18 stores on the web shop; category and search tests | 12 and 29 November 2026 |
 
-Each issue file states the SE Code clauses we applied and gives a verdict for each (meets, partly meets or does not meet), followed by the stakeholders affected and a critical reflection. Screenshots are indexed in the appendix.
+Each issue section applies specific SE Code clauses with a verdict, then covers the stakeholders affected and a critical reflection.
 
-We limited our testing to avoid harming others. We did not complete or cancel any orders, because a paid order that is later cancelled costs vendors food and money. We did not submit identity documents or payment details, and we created only one test account. We could not inspect network traffic or ReMeal's backend, so our findings describe what customers can see, not how data is processed internally.
+We did not complete or cancel any orders, since a cancelled paid order costs vendors food and money, and we used one test account without identity or payment details. We could not inspect ReMeal's backend, so our findings describe what customers can see.
 
 ## 4. Findings and SE Code Analysis
 
@@ -65,11 +65,11 @@ We limited our testing to avoid harming others. We did not complete or cancel an
 
 [Recommendations for the four issues](part2/recommendations.md)
 
-## 7. Conclusion
+## 7. Critical Reflection and Conclusion
 
-ReMeal does several things well. Guests can browse without an account, the app works without device location, its documents are dated and bilingual, and its cancellation rule has a genuine purpose: vendors set food aside once they accept an order. The weaknesses lie in what customers are shown when they decide. Consent is bundled into sign-up and marketing starts switched on; the cancellation cut-off is not visible at checkout; portions and mystery-bag contents are often unclear; and 146 of 178 listings carry no allergen statement, with no way to filter or search for one.
+Applying the SE Code first showed us where ReMeal falls short, but not what to do about it. Clause 1.03 itself pulls two ways for allergens, between safe software and the environmental benefit of rescuing more food, and the Code gives no rule for when a cancellation limit must be shown or whether a privacy choice should start on or off. The theories filled that gap but did not always agree. On allergens they reached the same answer for different reasons; on refunds, utilitarianism accepts ReMeal's restriction because it reduces waste, while Kantian ethics accepts it only if customers know the rule before paying. This conflict changed our view of the problem: the restriction is reasonable, and the ethical failure lies in how it is communicated. It also changed our view of professional responsibility. Most decisions we criticise belong to management, so an engineer's duty under clauses 1.04 and 2.07 is to raise these concerns and design screens that make the trade-offs visible, not to settle them alone.
 
-The SE Code identifies these gaps but cannot rank them, and the two theories agree on the remedies for different reasons: utilitarianism because clearer information prevents avoidable harm at little cost, and Kantian ethics because customers can only consent to what they can see. We found no evidence of deliberate deception or misuse of data. Our evidence is limited to what customers can observe, but it shows that a beneficial purpose does not by itself make a system's design fair.
+ReMeal does several things well: guest browsing, working without device location, dated bilingual documents and a cancellation rule with a genuine purpose. Its weaknesses lie in what customers see when they decide. We found no evidence of deliberate deception or misuse of data, but a beneficial purpose does not by itself make a system's design fair.
 
 ## References
 

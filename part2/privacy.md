@@ -4,7 +4,7 @@
 
 ## New Evidence: App, Web Shop and Policy Review
 
-We re-read ReMeal’s Privacy Notice and Terms on 12 November 2026, tested the web shop on 15 November 2026 and tested the Android app (version 1.1.19) on 16 November 2026. Screenshots (app [e01](../appendix/screenshots/part2-privacy/e01-launch.png)–[e24](../appendix/screenshots/part2-privacy/e24-profile.png) without e20; web shop [w01](../appendix/screenshots/part2-privacy/w01-shop-default-location.jpg)–[w05](../appendix/screenshots/part2-privacy/w05-notice-contact-section.jpg)) are in `appendix/screenshots/part2-privacy/` and detailed in the [privacy test log](privacy-test-log.md).
+We re-read ReMeal’s Privacy Notice and Terms on 12 November 2026, tested the web shop on 15 November 2026 and tested the Android app (version 1.1.19) on 16 November 2026. Results are detailed in the [privacy test log](privacy-test-log.md).
 
 ## SE Code Analysis
 
@@ -37,11 +37,11 @@ The Terms only require customers to “provide your location” so nearby vendor
 
 ### Comparison with similar apps
 
-Al Rezan et al. (2025, pp. 137–141) assessed the terms and privacy policies of nine Malaysian food delivery apps, including Grab and Foodpanda. None offered separate approvals, five described a right to withdraw consent, and three dated their documents. ReMeal shares the first weakness but describes withdrawal (§ 8) and dates both documents. That study examined documents only; our tests show a document review alone can misjudge an app.
+Al Rezan et al. (2025, pp. 137–141) assessed the terms and privacy policies of nine Malaysian food delivery apps, including Grab and Foodpanda. None offered separate approvals, five described a right to withdraw consent, and three dated their documents. ReMeal shares the first weakness but describes withdrawal (§ 8) and dates both documents.
 
 ### Clause 6.06 — Obey the law (and where the Code stops)
 
-On paper ReMeal may obey the law, as clause 6.06 asks. Its Notice is bilingual, withdrawal by email fits section 38, and users can stop direct marketing under section 43; it gives only an email for its data protection officer, not the phone number regulation 4 lists ([w05](../appendix/screenshots/part2-privacy/w05-notice-contact-section.jpg)). Default-on marketing can still be lawful and treat silence as consent, and the Code does not say whether a privacy choice should start on or off (see Section 6). We found no evidence that personal data was misused.
+On paper ReMeal may obey the law, as clause 6.06 asks. Its Notice is bilingual, withdrawal by email fits section 38, and users can stop direct marketing under section 43; it gives only an email for its data protection officer, not the phone number regulation 4 lists ([w05](../appendix/screenshots/part2-privacy/w05-notice-contact-section.jpg)). Default-on marketing can still be lawful and treat silence as consent, and the Code does not say whether a privacy choice should start on or off (see Section 5.1). We found no evidence that personal data was misused.
 
 ## Stakeholders Affected
 
@@ -60,7 +60,7 @@ On paper ReMeal may obey the law, as clause 6.06 asks. Its Notice is bilingual, 
 
 Testing corrected our Part 1 view. Part 1 focused on location, but the app already offers the choice we planned to recommend; the sign-up and marketing defaults proved weaker, so our recommendation moves to consent defaults.
 
-Our evidence has limits. We tested an emulator and a desktop browser, could not see what the app sends or stores, and did not press “Delete Account”. Our PDPA comparison is not a legal finding. Testing also meant giving ReMeal a name and email, so the review handed data to the system it assessed; because we went looking for problems, we also recorded what ReMeal does well.
+Our evidence has limits. We tested an emulator and a desktop browser, could not see what the app sends or stores, and did not press “Delete Account”. Our PDPA comparison is not a legal finding. Testing also meant giving ReMeal a name and email, so the review handed data to the system it assessed.
 
 ## References
 

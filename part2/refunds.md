@@ -8,8 +8,6 @@ ReMeal permits customers to request cancellation through in-app support before v
 
 During the Part 1 walkthrough on 3 November 2026, the cart and checkout showed the item price, delivery fee and total, but no cancellation warning was visible before the "Proceed to Payment" button ([Fig. A18](../appendix/screenshots/18-delivery-cart.png), [Fig. A19](../appendix/screenshots/19-checkout-top.png), [Fig. A20](../appendix/screenshots/20-checkout-bottom.png)).
 
-We contacted ReMeal to clarify its cancellation policy, order acceptance and refund process for missing or incorrect items.
-
 ## ReMeal's Operational Position
 
 ReMeal explained that vendors set aside food for customers once an order is accepted. The restriction protects this commitment and aims to minimise food waste (ReMeal Customer Support, personal communication, 5 December 2026; [r01](../appendix/screenshots/part2-refunds/r01-remeal-support-response.png)).
@@ -18,11 +16,11 @@ The seller guide states that unpaid orders are cancelled after ten minutes and r
 
 ReMeal confirmed that order confirmation is sent by email and through the app, where customers can track their orders. Neither its response nor the seller guide establishes whether customers are separately notified when vendor acceptance makes cancellation non-refundable.
 
-Customers can submit refund requests for missing or incorrect items through the app. ReMeal investigates and liaises with vendors ([r01](../appendix/screenshots/part2-refunds/r01-remeal-support-response.png)). Its seller documentation describes full refunds for cancelled orders and partial refunds for unfulfilled items. Platform fees are adjusted after partial refunds, and fully refunded orders incur no ReMeal fee. Refunds after completion are processed by ReMeal and may reduce the vendor's balance (ReMeal, n.d.-c).
+Customers can submit refund requests for missing or incorrect items through the app. ReMeal investigates and liaises with vendors ([r01](../appendix/screenshots/part2-refunds/r01-remeal-support-response.png)). Its seller documentation describes full refunds for cancelled orders and partial refunds for unfulfilled items. These may reduce the vendor's balance (ReMeal, n.d.-c).
 
 ## Comparison with Too Good To Go
 
-Too Good To Go's UK Terms describe a reservation-based model with purchase upon collection, allowing cancellation before collection is completed or the collection window ends, whichever occurs first (Too Good To Go, 2024, §§ 3.3, 3.6, 5.4). Yang and Yu (2026) found that surprise-bag sales can improve profitability and reduce waste, although these benefits are not guaranteed. Different payment arrangements and jurisdictions limit the comparison, and we did not test Too Good To Go's cancellation interface.
+Too Good To Go's UK Terms describe a reservation-based model with purchase upon collection, allowing cancellation before collection is completed or the collection window ends, whichever occurs first (Too Good To Go, 2024, §§ 3.3, 3.6, 5.4). Different payment arrangements and jurisdictions limit the comparison, and we did not test Too Good To Go's cancellation interface.
 
 ## SE Code Analysis: Refunds
 
@@ -52,7 +50,7 @@ Clause 2.07 requires engineers to identify, document and report significant soci
 
 ## Comparison with Malaysian Consumer Rules
 
-The Consumer Protection (Electronic Trade Transaction) Regulations 2024 require disclosure of sale conditions (reg. 3 and the Schedule), means to correct order errors (reg. 6) and complaint channels (reg. 7). ReMeal publishes its Terms and provides support. These regulations do not expressly require a separate checkout warning or unrestricted cancellation rights. Our evidence does not establish a legal breach.
+The Consumer Protection (Electronic Trade Transaction) Regulations 2024 place most disclosure duties, including the conditions of sale (reg. 3 and the Schedule), on the supplier, here the vendor. ReMeal's role is that of an online marketplace operator, which must ensure its suppliers comply, let customers correct order errors (reg. 6) and provide a complaint channel (reg. 7). ReMeal publishes Terms that cover cancellation and offers in-app support. The regulations do not expressly require a separate checkout warning or unrestricted cancellation rights, so our evidence does not establish a legal breach.
 
 ## Stakeholders Affected
 
@@ -69,7 +67,7 @@ The Consumer Protection (Electronic Trade Transaction) Regulations 2024 require 
 
 ## Critical Reflection
 
-Our Part 1 findings emphasised the customer's potential financial loss. ReMeal's response helped us recognise the competing interests of vendors and customers. Utilitarian reasoning supports restrictions that reduce waste (Mill, 1863), while Kantian ethics requires customers to be able to make informed choices (Kant, 1785/1998). A reasonable policy can still be communicated poorly. Engineers should raise this issue with management, but the Code does not determine the exact cancellation cut-off.
+Part 1 emphasised the customer's potential loss; ReMeal's response showed us the vendor's side. A reasonable policy can still be communicated poorly, and Section 5.7 weighs it using both theories.
 
 ## Limitations
 
@@ -85,4 +83,3 @@ We did not complete or cancel any orders, to avoid imposing unnecessary costs on
 - ReMeal. (n.d.-c). *Refunds and payouts*. https://remeal.app/guides/refunds-and-payouts
 - ReMeal. (2024b). *Terms and Conditions*. https://remeal.app/terms-and-conditions
 - Too Good To Go. (2024). *User terms*. https://www.toogoodtogo.com/en-gb/legal/terms-and-conditions-using-the-app
-- Yang, L., & Yu, M. (2026). Too Good To Go: Combating food waste with surprise clearance. *Management Science, 72*(3), 2307–2325. https://doi.org/10.1287/mnsc.2023.03001

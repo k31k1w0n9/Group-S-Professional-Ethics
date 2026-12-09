@@ -33,7 +33,7 @@ In Part 1, we reviewed four ReMeal listings and found that some descriptions lef
 
 ### Findings from Table D1
 
-Table D1 records missing or incomplete ingredient information in 14 listings (1, 2, 4, 5, 7–10 and 13–18). Listing 5 showed a photo of the Red Velvet Mini cake without a written description ([d05](../appendix/screenshots/part2-descriptions-and-photos/05-red-velvet-mini.jpg)). In 7 listings, the photo showed the main item described and the observation table recorded no obvious discrepancy (Listings 3, 6, 12, 13, 17, 19 and 20). Other photos left some details unclear. For example, Listing 2 shows several servings of takoyaki without identifying which portion represents one box. In Listings 4 and 9, the photos show several buffet dishes that the descriptions do not name.
+Table D1 records missing or incomplete ingredient information in 14 listings (1, 2, 4, 5, 7–10 and 13–18). Listing 5 showed a photo of the Red Velvet Mini cake without a written description ([d05](../appendix/screenshots/part2-descriptions-and-photos/05-red-velvet-mini.jpg)). In 7 listings, the photo showed the main item described and the observation table recorded no obvious discrepancy (Listings 3, 6, 12, 13, 17, 19 and 20). In Listings 4 and 9, the photos show several buffet dishes that the descriptions do not name.
 
 ## SE Code Analysis
 
@@ -55,7 +55,7 @@ Table D1 records missing or incomplete ingredient information in 14 listings (1,
 
 **Reasoning.** Clause 3.01 asks engineers to make significant trade-offs clear (IEEE-CS/ACM Joint Task Force, 1999). Requiring vendors to list every pastry would give customers more detail, but vendors would have to update the listing whenever their surplus changed. Listing 1 shows how a minimum value can give customers a useful guarantee across different assortments. A form that lets vendors specify a minimum value or a portion size could make that commitment visible before customers order.
 
-**Counterpoint.** The number and size of the pastries may vary with the bakery’s leftover stock, so it may be difficult to promise a fixed portion. A minimum retail value, if the bakery can guarantee one, would still give customers a way to judge the offer before ordering.
+**Counterpoint.** Portions may vary with the bakery’s leftover stock, but a guaranteed minimum retail value would still let customers judge the offer.
 
 ## Stakeholders Affected
 
@@ -68,7 +68,6 @@ Table D1 records missing or incomplete ingredient information in 14 listings (1,
 | ReMeal and its software team (indirectly affected) | The app displays photos alongside descriptions | Clear captions could help customers understand the listings | Listings 1, 2, 4, 5, 9, 11, 14, 15 and 16 show unclear portions, unnamed dishes, missing descriptions or photo-description differences |
 | Children for whom adults book meals (indirectly affected) | The buffet listing gives an age range but no dish names | Adults may struggle to tell whether the menu suits the child | Listing 4 specifies ages 6–12 and shows several dishes without naming them |
 
-Clear descriptions and photos help customers decide how much food to order and whether it suits the person who will eat it. Adults ordering for children may need more information about the dishes on offer. When surplus stock changes, ReMeal’s software team could let vendors state what they can guarantee, such as a minimum retail value or a portion range.
 
 ## Critical Reflection
 
