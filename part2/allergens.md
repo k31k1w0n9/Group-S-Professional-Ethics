@@ -61,7 +61,7 @@ Checkout adds no allergen warning ([Fig. A20](../appendix/screenshots/20-checkou
 
 ## Recommendation
 
-We recommend requiring every listing to carry one structured allergen choice (“Contains”, “May contain” or “Allergen information not provided”), which could also drive an allergen filter (see Recommendations).
+We recommend requiring every listing to carry one structured allergen choice (“Contains”, “May contain” or “Allergen information not provided”), which could also drive an allergen filter (see [Recommendations](recommendations.md)).
 
 ## Critical Reflection
 

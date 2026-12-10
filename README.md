@@ -41,7 +41,7 @@ ReMeal Sdn. Bhd.'s Malaysian app connects surplus-food vendors, such as hotels, 
 
 | Issue | Part 2 evidence | Dates |
 |---|---|---|
-| Privacy | Privacy Notice and Terms re-read; four tests on the Android app (v1.1.19, emulator) and the web shop; PDPA comparison | 12, 15 and 16 November 2026 |
+| Privacy | Privacy Notice and Terms re-read; four tests on the Android app (v1.1.19, emulator) and the web shop; PDPA comparison | 12, 15 and 16 November 2026 (web-shop screenshots recaptured 26 November 2026) |
 | Refunds | Terms and seller guides; Part 1 checkout screens; written response from ReMeal Customer Support; Too Good To Go's terms | 3 November and 5 December 2026 |
 | Descriptions and photos | 20 listings, each description compared with its photo | 26–28 November and 4 December 2026 |
 | Allergens | Allergen wording of all 178 listings at 18 stores on the web shop; category and search tests | 12 and 29 November 2026 |

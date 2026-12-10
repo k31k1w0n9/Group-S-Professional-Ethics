@@ -65,9 +65,8 @@ Table D1 records missing or incomplete ingredient information in 14 listings (1,
 |---|---|---|---|
 | Customers deciding how much food to order (directly affected) | Portion details or photos do not always make clear how much food one order includes | Customers may find it difficult to judge one portion size before ordering | Listings 2, 14, 15 and 16 show unclear or inconsistent portion information |
 | Food vendors (directly affected) | Mystery bag contents vary with surplus stock | Vendors can sell surplus without promising fixed contents | Listings 1, 14, 15 and 18 offer surplus-dependent, assorted or randomly selected items |
-| ReMeal and its software team (indirectly affected) | The app displays photos alongside descriptions | Clear captions could help customers understand the listings | Listings 1, 2, 4, 5, 9, 11, 14, 15 and 16 show unclear portions, unnamed dishes, missing descriptions or photo-description differences |
+| ReMeal and its developers (operating company) | The app displays photos alongside descriptions | Clear captions could help customers understand the listings | Listings 1, 2, 4, 5, 9, 11, 14, 15 and 16 show unclear portions, unnamed dishes, missing descriptions or photo-description differences |
 | Children for whom adults book meals (indirectly affected) | The buffet listing gives an age range but no dish names | Adults may struggle to tell whether the menu suits the child | Listing 4 specifies ages 6–12 and shows several dishes without naming them |
-
 
 ## Critical Reflection
 

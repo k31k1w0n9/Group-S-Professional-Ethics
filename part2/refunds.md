@@ -1,4 +1,4 @@
-# Part 2: Refunds and Cancellations
+# Part 2 — Refunds and Cancellations
 
 [Back to the report](../README.md) · [Part 1 refunds](../issues/refunds.md) · [Screenshot evidence](../appendix/screenshot-evidence.md)
 
@@ -22,9 +22,9 @@ Customers can submit refund requests for missing or incorrect items through the 
 
 Too Good To Go's UK Terms describe a reservation-based model with purchase upon collection, allowing cancellation before collection is completed or the collection window ends, whichever occurs first (Too Good To Go, 2024, §§ 3.3, 3.6, 5.4). Different payment arrangements and jurisdictions limit the comparison, and we did not test Too Good To Go's cancellation interface.
 
-## SE Code Analysis: Refunds
+## SE Code Analysis
 
-### Clause 1.06: Fair and honest communication (partially meets)
+### Clause 1.06 — Fair and honest communication: partly meets
 
 **Claim.** Cancellation conditions are published but may not be sufficiently visible during ordering.
 
@@ -34,7 +34,7 @@ Too Good To Go's UK Terms describe a reservation-based model with purchase upon 
 
 **Counterpoint.** ReMeal publishes its Terms and offers support. Our observations cannot establish that the warning is absent throughout the ordering process.
 
-### Clause 3.01: Appropriate and clear trade-offs (partially meets)
+### Clause 3.01 — Appropriate and clear trade-offs: partly meets
 
 **Claim.** The restriction has a legitimate purpose, but its trade-offs need clearer communication.
 
@@ -44,7 +44,7 @@ Too Good To Go's UK Terms describe a reservation-based model with purchase upon 
 
 **Counterpoint.** Perishable stock has a limited resale window, making the restriction reasonable. The concern is how it is communicated.
 
-### Clause 2.07: Reporting significant concerns (cannot be assessed externally)
+### Clause 2.07 — Reporting significant concerns: cannot be assessed externally
 
 Clause 2.07 requires engineers to identify, document and report significant social concerns. Unclear cancellation conditions warrant investigation because they could cause avoidable financial loss. However, we cannot observe ReMeal's internal reporting practices or determine whether engineers have already raised these concerns.
 
@@ -54,16 +54,18 @@ The Consumer Protection (Electronic Trade Transaction) Regulations 2024 place mo
 
 ## Stakeholders Affected
 
+**Table R1.** Stakeholders affected by refund and cancellation practices
+
 | Stakeholder | Feature or practice | Potential effect | Evidence |
 |---|---|---|---|
 | Customers (direct) | Cancellation restriction and refund requests | Financial loss following voluntary cancellation; access to support for order problems | Terms §§ 5.7–5.8; Figs. A18–A20; r01 |
 | Vendors (business partners) | Reservation and preparation of accepted orders | Protection from late cancellations, lost sales and wasted stock | ReMeal, n.d.-b; r01 |
 | Kitchen staff (workers) | Preparing accepted orders | Wasted preparation time and labour if orders are cancelled | ReMeal, n.d.-b |
 | ReMeal management and support staff (operator) | Refund investigation and complaint handling | Responsibility for investigating requests and coordinating resolutions with vendors | ReMeal, n.d.-c; r01 |
-| Software developers | Checkout, order status and refund interface design | Responsibility for communicating cancellation conditions and making support accessible | Figs. A18–A20; r01 |
-| Payment service providers | Payment and refund processing | Financial transaction and refund administration | ReMeal, n.d.-c |
+| Software developers (developers) | Checkout, order status and refund interface design | Responsibility for communicating cancellation conditions and making support accessible | Figs. A18–A20; r01 |
+| Payment service providers (indirect) | Payment and refund processing | Financial transaction and refund administration | ReMeal, n.d.-c |
 | Other customers (indirect) | Reserved inventory | Reduced availability while stock is reserved | ReMeal, n.d.-b |
-| Consumer protection authorities (indirect) | Marketplace disclosures and complaint mechanisms | Oversight of consumer protection requirements | Consumer Protection Regulations 2024 |
+| Consumer protection authorities (indirect) | Marketplace disclosures and complaint mechanisms | Oversight of consumer protection requirements | Consumer Protection (Electronic Trade Transaction) Regulations 2024 |
 
 ## Critical Reflection
 
@@ -77,9 +79,7 @@ We did not complete or cancel any orders, to avoid imposing unnecessary costs on
 
 - Consumer Protection (Electronic Trade Transaction) Regulations 2024 (Malaysia), P.U. (A) 449. https://repositori.kpdn.gov.my/bitstream/123456789/5299/1/PERATURAN%20URUSNIAGA%20PERDAGANGAN%20DALAM%20ELEKTRONIK%202024.pdf
 - IEEE-CS/ACM Joint Task Force. (1999). *Software Engineering Code of Ethics and Professional Practice*. https://www.computer.org/education/code-of-ethics
-- Kant, I. (1998). *Groundwork of the metaphysics of morals* (M. Gregor, Trans.). Cambridge University Press. (Original work published 1785)
-- Mill, J. S. (1863). *Utilitarianism*. Parker, Son, and Bourn.
 - ReMeal. (n.d.-b). *Making your first sale*. https://remeal.app/guides/making-your-first-sale
 - ReMeal. (n.d.-c). *Refunds and payouts*. https://remeal.app/guides/refunds-and-payouts
-- ReMeal. (2024b). *Terms and Conditions*. https://remeal.app/terms-and-conditions
+- ReMeal. (2024b). *Terms and Conditions*. Last updated 21 May 2024. https://remeal.app/terms-and-conditions
 - Too Good To Go. (2024). *User terms*. https://www.toogoodtogo.com/en-gb/legal/terms-and-conditions-using-the-app

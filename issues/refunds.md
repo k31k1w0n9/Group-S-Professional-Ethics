@@ -1,6 +1,6 @@
 # Issue 2: Refunds and Cancellations
 
-[Report](../README.md) · [Ethical analysis](../ethical-analysis.md) · [Evidence](../appendix/screenshot-evidence.md)
+[Part 1 report](../part1-report.md) · [Ethical analysis](../ethical-analysis.md) · [Evidence](../appendix/screenshot-evidence.md)
 
 ## 4.2 Refunds and Consumer Protection
 

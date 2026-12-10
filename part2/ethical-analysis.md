@@ -14,7 +14,7 @@ Al Rezan et al. (2025) found that none of nine Malaysian food delivery apps offe
 
 Table 5.1 combines the stakeholders from the four issue sections, from direct users to groups who never open the app, with evidence for each.
 
-**Table 5.1. Stakeholders affected by the four issues**
+**Table 5.1.** Stakeholders affected by the four issues
 
 | Stakeholder | Type | Issue(s) | How they are affected | Example from our evidence |
 |---|---|---|---|---|
@@ -22,11 +22,11 @@ Table 5.1 combines the stakeholders from the four issue sections, from direct us
 | Customers with food allergies | Direct | Allergens | Must ask each vendor before ordering, or avoid most listings | 146 of 178 listings with no allergen statement; Terms § 5.3 |
 | Children and others who eat food someone else bought | Indirect | Allergens, descriptions | At risk without seeing the listing themselves | 13 of 13 children's listings with no allergen statement; Listing 4 names ages 6–12 but not the dishes |
 | Vendors | Business partner | Refunds, descriptions, allergens | Protected from late cancellations; write all listing and allergen information | Terms § 9.3; ReMeal Customer Support reply |
-| Kitchen staff | Worker | Refunds, allergens | Lose preparation time if orders are cancelled; answer allergen questions | Seller guide; Tan et al. (2023) |
-| ReMeal management and support staff | Operating company | All four | Set the policies and handle refund requests | Terms; support reply (5 December 2026) |
+| Kitchen staff | Worker | Refunds, allergens | Lose preparation time if orders are cancelled; answer allergen questions | ReMeal (n.d.-b); Tan et al. (2023) |
+| ReMeal management and support staff | Operating company | All four | Set the policies and handle refund requests | ReMeal (2024b); support reply (5 December 2026) |
 | ReMeal's developers (in-house or contracted; not known to us) | Developers | All four | Build the checkout, order status, listing form and consent screens that management's policies are delivered through | Figs. A18–A20; no structured allergen field |
-| Other customers | Indirect | Refunds | Less stock available while it is reserved | Seller guide |
-| Payment service providers | Indirect | Refunds | Process payments and refunds | Seller guide |
+| Other customers | Indirect | Refunds | Less stock available while it is reserved | ReMeal (n.d.-b) |
+| Payment service providers | Indirect | Refunds | Process payments and refunds | ReMeal (n.d.-c) |
 | Regulators (consumer protection, personal data, food) | Indirect | All four | Oversee disclosure, data protection and food labelling | Consumer Protection (Electronic Trade Transaction) Regulations 2024; PDPA 2010; Food Regulations 1985 |
 | The environment | Indirect | All four | Benefits if the app reduces food waste | ReMeal's stated purpose; CO₂e figures unverified |
 
@@ -62,4 +62,4 @@ The refund restriction shows the same split. ReMeal says vendors set food aside 
 - Too Good To Go. (2024). *User terms*. https://www.toogoodtogo.com/en-gb/legal/terms-and-conditions-using-the-app
 - Yang, L., & Yu, M. (2026). Too Good To Go: Combating food waste with surprise clearance. *Management Science, 72*(3), 2307–2325. https://doi.org/10.1287/mnsc.2023.03001
 
-Also cited here and listed in the report's main reference list: ReMeal (2024b), *Terms and Conditions*; Tan et al. (2023); Consumer Protection (Electronic Trade Transaction) Regulations 2024.
+Also cited here and listed in the report's main reference list: Consumer Protection (Electronic Trade Transaction) Regulations 2024; Food Regulations 1985; Personal Data Protection Act 2010; ReMeal (2024b, n.d.-b, n.d.-c); Tan et al. (2023).

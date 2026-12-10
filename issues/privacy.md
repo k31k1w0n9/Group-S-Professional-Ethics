@@ -1,6 +1,6 @@
 # Issue 1: Privacy and Personal Data
 
-[Report](../README.md) · [Ethical analysis](../ethical-analysis.md) · [Evidence](../appendix/screenshot-evidence.md)
+[Part 1 report](../part1-report.md) · [Ethical analysis](../ethical-analysis.md) · [Evidence](../appendix/screenshot-evidence.md)
 
 ## 4.1 Privacy and Personal Data in Food Delivery Apps
 

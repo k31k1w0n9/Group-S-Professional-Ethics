@@ -1,6 +1,6 @@
 # Issues 3 and 4: Food Descriptions, Photos and Allergens
 
-[Report](../README.md) · [Ethical analysis](../ethical-analysis.md) · [Evidence](../appendix/screenshot-evidence.md)
+[Part 1 report](../part1-report.md) · [Ethical analysis](../ethical-analysis.md) · [Evidence](../appendix/screenshot-evidence.md)
 
 ## 4.3 Food Descriptions, Allergens, and Food Safety
 

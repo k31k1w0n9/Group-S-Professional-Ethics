@@ -1,6 +1,6 @@
 # 6. Ethical Analysis
 
-[Back to the report](README.md)
+[Back to the Part 1 report](part1-report.md)
 
 ## 6.1 Relevant ACM/IEEE Code Principles
 
