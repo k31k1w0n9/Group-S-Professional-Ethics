@@ -11,9 +11,9 @@ Use the index to find a figure, then expand **View screenshot** to see a centred
 | Default location and notifications | [A12](#figure-a12-default-location-option-and-location-access-banner)–[A13](#figure-a13-notification-permission-after-opening-the-home-screen) | Observed permission sequence |
 | Vendor terms and refunds | [A14](#figure-a14-terms-on-vendors-representations)–[A15](#figure-a15-terms-on-cancellation-and-refunds) | Platform responsibilities and cancellation rules |
 | App Store privacy summary | [A16](#figure-a16-apple-app-store-privacy-label-summary-view-developer-provided) | Developer-provided disclosures |
-| Supplemental allergen example | [A17](#figure-a17-separate-listing-with-a-may-contain-traces-allergen-note) | An example outside Table 1 |
+| Supplemental allergen example | [A17](#figure-a17-separate-listing-with-a-may-contain-traces-allergen-note) | An example outside Part 1, Table 1 |
 | Delivery cart and checkout | [A18](#figure-a18-remeal-delivery-cart)–[A20](#figure-a20-delivery-checkout-lower-section) | Prices, replacement options and visible warnings |
-| Four sampled listings | [A21](#figure-a21-dorsett-40-off-buffet-breakfast-available-daily-listing)–[A24](#figure-a24-krem-waffle--eternal-series-listing) | Table 1 and food/allergen findings |
+| Four sampled listings | [A21](#figure-a21-dorsett-40-off-buffet-breakfast-available-daily-listing)–[A24](#figure-a24-krem-waffle--eternal-series-listing) | Part 1, Table 1 and food/allergen findings |
 | Part 2 tests: privacy, allergens, listings | [Part 2 Evidence](#part-2-evidence) | Part 2 findings |
 
 **Capture dates:** A1–A15 and A17: 2 November 2026, as recorded by the group. A16 and A18–A20: 3 November 2026. A21–A24: 1–3 November 2026, as recorded by the group. These images record displayed information, not independently verified vendor claims or backend behaviour.
@@ -260,7 +260,7 @@ Captured 3 November 2026 from the Malaysian App Store listing for ReMeal (Apple 
 
 ### Figure A17: Separate listing with a “may contain traces” allergen note
 
-This separate Sunset Terrace listing displays a “may contain traces” note. It is not part of the four-offer sample in Table 1.
+This separate Sunset Terrace listing displays a “may contain traces” note. It is not part of the four-offer sample in Part 1, Table 1.
 
 <details>
 <summary>View screenshot A17</summary>
